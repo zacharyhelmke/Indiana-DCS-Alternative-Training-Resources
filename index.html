@@ -1,0 +1,2137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Indiana DCS Alternative Training Navigator</title>
+<style>
+:root {
+  --bg: #f7f7fb;
+  --card: #ffffff;
+  --text: #1f2937;
+  --muted: #6b7280;
+  --line: #d1d5db;
+  --accent: #1d4ed8;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.45;
+}
+header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background: rgba(255,255,255,.96);
+  border-bottom: 1px solid var(--line);
+  padding: 16px 20px;
+  backdrop-filter: blur(8px);
+}
+header h1 {
+  margin: 0 0 8px 0;
+  font-size: 24px;
+}
+header p {
+  margin: 0;
+  color: var(--muted);
+}
+.wrap {
+  display: grid;
+  grid-template-columns: 280px 1fr;
+  gap: 20px;
+  padding: 20px;
+}
+aside {
+  position: sticky;
+  top: 90px;
+  align-self: start;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  padding: 16px;
+  max-height: calc(100vh - 120px);
+  overflow: auto;
+}
+aside h3 { margin-top: 0; }
+aside nav {
+  display: grid;
+  gap: 8px;
+}
+aside a {
+  color: var(--accent);
+  text-decoration: none;
+}
+main {
+  display: grid;
+  gap: 16px;
+}
+.card {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  padding: 18px;
+}
+.category h2 {
+  margin: 0 0 4px 0;
+}
+.meta {
+  color: var(--muted);
+  margin-top: 0;
+}
+.search {
+  width: 100%;
+  padding: 12px 14px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  font-size: 16px;
+}
+.page-detail {
+  margin-top: 12px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 10px 12px;
+  background: #fcfcff;
+}
+.page-detail summary {
+  cursor: pointer;
+  font-weight: bold;
+}
+pre {
+  white-space: pre-wrap;
+  word-wrap: break-word;
+  overflow-wrap: anywhere;
+  font-family: inherit;
+  font-size: 14px;
+  margin: 10px 0 0 0;
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+th, td {
+  border: 1px solid var(--line);
+  padding: 10px;
+  vertical-align: top;
+  text-align: left;
+}
+th {
+  background: #f3f4f6;
+}
+small {
+  color: var(--muted);
+}
+@media (max-width: 960px) {
+  .wrap { grid-template-columns: 1fr; }
+  aside { position: static; max-height: none; }
+}
+.hidden { display:none; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Indiana DCS Approved Alternative In-Service Training Navigator</h1>
+  <p>A cleaner, clickable version of the uploaded PDF, grouped by category and page range.</p>
+</header>
+
+<div class="wrap">
+  <aside>
+    <h3>Jump to section</h3>
+    <nav><a href="#alternative-training-requirements">Alternative Training Requirements</a>
+<a href="#developmental-disabilities">Developmental Disabilities</a>
+<a href="#diagnosis">Diagnosis</a>
+<a href="#lifelong-success">Lifelong Success</a>
+<a href="#parenting-managing-behaviors">Parenting / Managing Behaviors</a>
+<a href="#conferences-webinars-workshops">Conferences / Webinars / Workshops</a>
+<a href="#podcasts">Podcasts</a>
+<a href="#adoption">Adoption</a>
+<a href="#foster-care">Foster Care</a>
+<a href="#kinship-relative-care">Kinship / Relative Care</a>
+<a href="#sexual-abuse">Sexual Abuse</a>
+<a href="#substance-use">Substance Use</a>
+<a href="#effects-of-trauma">Effects of Trauma</a></nav>
+  </aside>
+
+  <main>
+    <section class="card">
+      <h2>How to use this page</h2>
+      <p>Use the search box to filter sections by keyword. Open any section to view the extracted text from that part of the PDF. The link directory below collects web links that were visible in the source file.</p>
+      <input id="searchBox" class="search" type="search" placeholder="Search categories or page text..." />
+      <small>Tip: search terms like trauma, podcast, webinar, autism, adoption, or foster.</small>
+    </section>
+
+    <section class="card" id="requirements">
+      <h2>Alternative training requirements summary</h2>
+      
+<ul>
+  <li>Licensed resource family homes must complete <strong>15 hours</strong> of annual in-service training after initial licensure.</li>
+  <li>Up to <strong>8 hours</strong> may be earned through approved alternative training when 15 hours are required.</li>
+  <li>Therapeutic certificate holders must complete <strong>20 hours</strong> annually, including 10 standard hours plus 10 therapeutic hours.</li>
+  <li>Up to <strong>8 hours</strong> may be earned through approved alternative training when 20 hours are required.</li>
+  <li>The PDF says alternative activities must be on the current approved list unless separately approved by the licensing worker.</li>
+</ul>
+
+    </section>
+
+    <section class="card" id="link-directory">
+      <h2>Direct link directory pulled from the PDF</h2>
+      <table>
+        <thead><tr><th>PDF page</th><th>Link</th></tr></thead>
+        <tbody>
+          <tr><td>2</td><td><a href="http://www.in.gov/dcs/3332.htm" target="_blank" rel="noopener">http://www.in.gov/dcs/3332.htm</a></td></tr>
+<tr><td>2</td><td><a href="https://forge-forward.org/trainings-events/recorded-webinars/" target="_blank" rel="noopener">https://forge-forward.org/trainings-events/recorded-webinars/</a></td></tr>
+<tr><td>2</td><td><a href="https://indianacesa.org/icesa-programs-training/archived-webinars/" target="_blank" rel="noopener">https://indianacesa.org/icesa-programs-training/archived-webinars/</a></td></tr>
+<tr><td>10</td><td><a href="https://allriseforchildren.com/watch-the-film/" target="_blank" rel="noopener">https://allriseforchildren.com/watch-the-film/</a></td></tr>
+<tr><td>14</td><td><a href="https://www.youtube.com/" target="_blank" rel="noopener">https://www.youtube.com/</a></td></tr>
+<tr><td>15</td><td><a href="https://www.youtube.com/" target="_blank" rel="noopener">https://www.youtube.com/</a></td></tr>
+<tr><td>16</td><td><a href="https://www.fosterparentc" target="_blank" rel="noopener">https://www.fosterparentc</a></td></tr>
+<tr><td>23</td><td><a href="https://www.youtube.com/" target="_blank" rel="noopener">https://www.youtube.com/</a></td></tr>
+<tr><td>24</td><td><a href="https://www.familylife.com" target="_blank" rel="noopener">https://www.familylife.com</a></td></tr>
+<tr><td>26</td><td><a href="https://www.nfpati.org/" target="_blank" rel="noopener">https://www.nfpati.org/</a></td></tr>
+<tr><td>28</td><td><a href="https://www.youtube.com/" target="_blank" rel="noopener">https://www.youtube.com/</a></td></tr>
+<tr><td>30</td><td><a href="https://campsite.bio/fasdcollaborative?fbclid=IwAR16qAL5j337ZaS3zfAx8WD-" target="_blank" rel="noopener">https://campsite.bio/fasdcollaborative?fbclid=IwAR16qAL5j337ZaS3zfAx8WD-</a></td></tr>
+<tr><td>30</td><td><a href="https://www.fasdcollaborative.com/ondemand" target="_blank" rel="noopener">https://www.fasdcollaborative.com/ondemand</a></td></tr>
+<tr><td>30</td><td><a href="https://www.fasdcollaborative.com/" target="_blank" rel="noopener">https://www.fasdcollaborative.com/</a></td></tr>
+<tr><td>31</td><td><a href="https://fosteringnc.org/" target="_blank" rel="noopener">https://fosteringnc.org/</a></td></tr>
+<tr><td>31</td><td><a href="https://ismhi.indiana.edu/events/ishmi-whole-child-summit.html" target="_blank" rel="noopener">https://ismhi.indiana.edu/events/ishmi-whole-child-summit.html</a></td></tr>
+<tr><td>31</td><td><a href="https://www.inf2f.org/heart-to-heart-conference.html" target="_blank" rel="noopener">https://www.inf2f.org/heart-to-heart-conference.html</a></td></tr>
+<tr><td>31</td><td><a href="https://iyi.org/webinars/" target="_blank" rel="noopener">https://iyi.org/webinars/</a></td></tr>
+<tr><td>31</td><td><a href="https://campsite.bio/fasdcollaborative?fbclid=IwAR16qAL5j337ZaS3zfAx8WD-" target="_blank" rel="noopener">https://campsite.bio/fasdcollaborative?fbclid=IwAR16qAL5j337ZaS3zfAx8WD-</a></td></tr>
+<tr><td>31</td><td><a href="https://replantedconference.org" target="_blank" rel="noopener">https://replantedconference.org</a></td></tr>
+<tr><td>31</td><td><a href="https://www.filledretreat.com/filled-east-registration/filled2023" target="_blank" rel="noopener">https://www.filledretreat.com/filled-east-registration/filled2023</a></td></tr>
+<tr><td>36</td><td><a href="https://podcasts.apple.com/us/podcast/fostering-change/id1473164197" target="_blank" rel="noopener">https://podcasts.apple.com/us/podcast/fostering-change/id1473164197</a></td></tr>
+<tr><td>36</td><td><a href="https://podcasts.apple.com/us/podcast/on-purpose-with-jay-" target="_blank" rel="noopener">https://podcasts.apple.com/us/podcast/on-purpose-with-jay-</a></td></tr>
+<tr><td>36</td><td><a href="https://theadoptionconnection.com/category/podcast/" target="_blank" rel="noopener">https://theadoptionconnection.com/category/podcast/</a></td></tr>
+<tr><td>36</td><td><a href="https://podcasts.apple.com/us/podcast/the-forgotten-podcast/id1106738239" target="_blank" rel="noopener">https://podcasts.apple.com/us/podcast/the-forgotten-podcast/id1106738239</a></td></tr>
+<tr><td>36</td><td><a href="https://podcasts.apple.com/us/podcast/the-adopting-and-fostering-" target="_blank" rel="noopener">https://podcasts.apple.com/us/podcast/the-adopting-and-fostering-</a></td></tr>
+<tr><td>36</td><td><a href="https://podcasts.apple.com/us/podcast/the-baffling-behavior-show-parenting-after-" target="_blank" rel="noopener">https://podcasts.apple.com/us/podcast/the-baffling-behavior-show-parenting-after-</a></td></tr>
+<tr><td>39</td><td><a href="https://theforgotteninitiative.o" target="_blank" rel="noopener">https://theforgotteninitiative.o</a></td></tr>
+<tr><td>42</td><td><a href="https://protect2.fireeye.com/v1/url?k=c700f73f-989bce08-c704be3f-" target="_blank" rel="noopener">https://protect2.fireeye.com/v1/url?k=c700f73f-989bce08-c704be3f-</a></td></tr>
+<tr><td>42</td><td><a href="https://www.indianafostercare.org/s/article/Licensed-Foster-Parent-" target="_blank" rel="noopener">https://www.indianafostercare.org/s/article/Licensed-Foster-Parent-</a></td></tr>
+<tr><td>43</td><td><a href="http://www.iarca.org/uploads/" target="_blank" rel="noopener">http://www.iarca.org/uploads/</a></td></tr>
+<tr><td>47</td><td><a href="https://www.imdb.com/title/tt26453917/" target="_blank" rel="noopener">https://www.imdb.com/title/tt26453917/</a></td></tr>
+<tr><td>47</td><td><a href="https://vimeo.com/ondemand/boysdoc" target="_blank" rel="noopener">https://vimeo.com/ondemand/boysdoc</a></td></tr>
+<tr><td>47</td><td><a href="https://www.californiasforgottenchildren.com/" target="_blank" rel="noopener">https://www.californiasforgottenchildren.com/</a></td></tr>
+<tr><td>47</td><td><a href="https://www.rightnowmedia.org/Content/Series/4" target="_blank" rel="noopener">https://www.rightnowmedia.org/Content/Series/4</a></td></tr>
+<tr><td>48</td><td><a href="https://imdb.com/title/tt20560404/" target="_blank" rel="noopener">https://imdb.com/title/tt20560404/</a></td></tr>
+<tr><td>48</td><td><a href="https://www.iamjanedoefilm.com/" target="_blank" rel="noopener">https://www.iamjanedoefilm.com/</a></td></tr>
+<tr><td>48</td><td><a href="https://indianacesa.org/icesa-programs-" target="_blank" rel="noopener">https://indianacesa.org/icesa-programs-</a></td></tr>
+<tr><td>48</td><td><a href="https://www.pbs.org/wgbh/frontline/documentary/traffic" target="_blank" rel="noopener">https://www.pbs.org/wgbh/frontline/documentary/traffic</a></td></tr>
+<tr><td>52</td><td><a href="https://instituteforfamily.org/from-place-to-place/" target="_blank" rel="noopener">https://instituteforfamily.org/from-place-to-place/</a></td></tr>
+<tr><td>53</td><td><a href="https://michianafamilycenter.org/events" target="_blank" rel="noopener">https://michianafamilycenter.org/events</a></td></tr>
+
+        </tbody>
+      </table>
+      <p><small>Some links in the PDF appear line-wrapped or truncated in the source file, so a few may need manual verification.</small></p>
+    </section>
+
+    
+    <section id="alternative-training-requirements" class="category">
+      <h2>Alternative Training Requirements</h2>
+      <p class="meta">PDF pages 2–2</p>
+      
+        <details class="page-detail">
+          <summary>Page 2</summary>
+          <pre>1 
+ 
+Alternative Training Requirements 
+The Indiana Department of Child Services (DCS) requires each person who is issued a license to operate a resource family home 
+to successfully complete 15 hours of in-service training annually following completion of their initial licensure. Eight hours of 
+credit is the most that can be earned through alternative in-service training when 15 hours are required. 
+DCS requires each licensee who has a therapeutic certiﬁcate to successfully complete 20 hours of in-service training annually, 
+which includes 10 hours of training as required in order to be licensed as a resource parent and 10 of additional therapeutic 
+training to meet the child’s speciﬁc needs. Eight hours of credit is the most that can be earned through alternative in-service 
+training when 20 hours are required. 
+The following steps are to be taken when fulﬁlling the alternative training hour requirement: 
+1. Verify that the alternative training activities are on the Current Approved Alternative In-Service Training list; 
+2. Contact the licensing worker to request approval of any non-approved training activities 
+3. Complete and submit an Alternative Training Veriﬁcation (SF52643/CW2110) form to be approved by the licensing 
+worker after reading a book or viewing a tape/video. <a href="http://www.in.gov/dcs/3332.htm" target="_blank" rel="noopener">http://www.in.gov/dcs/3332.htm</a> 
+4. The licensing worker will maintain documentation for alternative in-service training requirement exceptions in an 
+individual ﬁle at the DCS local office or LCPA office. 
+In-service training is available to prospective resource parents, licensed resource parents, prospective adoptive parents, DCS 
+merit staff, and respite care providers. All alternative in-service training must be related to the roles of the resource parent(s) in 
+working with families and children and be approved by the RAPT and Provider Assistant Deputy Director. Training hours will not be 
+given nor will they be accepted for Quality Assurance purposes if they are not on the Approved Alternative In-Service Training list. 
+Please note that state and local, laws, policies, and procedures take precedence over any information found within these 
+materials or at the approved web sites listed. 
+For those who are already licensed foster parents; new training hour requirement will be explained at the time of annual review 
+and effective for the coming year 
+1. Total hours = 15 
+a. At least 7 hours in person (face to face) 
+b. Up to 8 hours may be alternative (online trainings, books, videos) 
+&quot;**Great resources with MANY other webinars include: 
+Forge <a href="https://forge-forward.org/trainings-events/recorded-webinars/" target="_blank" rel="noopener">https://forge-forward.org/trainings-events/recorded-webinars/</a> 
+IPATH <a href="https://indianacesa.org/icesa-programs-training/archived-webinars/" target="_blank" rel="noopener">https://indianacesa.org/icesa-programs-training/archived-webinars/</a> &quot;</pre>
+        </details>
+        
+    </section>
+    
+    <section id="developmental-disabilities" class="category">
+      <h2>Developmental Disabilities</h2>
+      <p class="meta">PDF pages 3–5</p>
+      
+        <details class="page-detail">
+          <summary>Page 3</summary>
+          <pre>2 
+ 
+DEVELOPMENTAL DISABILITIES 
+TITLE 
+AUTHOR/DIRECTOR/ 
+PRODUCER/ACTOR 
+BOOK/ 
+MOVIE 
+# OF 
+PAGES/LENGT
+H/MINUTES CREDIT HOURS 
+As We See It (2022) Prime Video 
+Series 
+8 episodes 
+All episodes= 
+4.50 
+Episode 1= .75 
+Episode 2= .50 
+Episode 3= .50 
+Episode 4= .50 
+Episode 5= .50 
+Episode 6= .50 
+Episode 7= .50 
+Episode 8= .75 
+All episodes= 4.50 
+Episode 1= .75 
+Episode 2= .50 
+Episode 3= .50 
+Episode 4= .50 
+Episode 5= .50 
+Episode 6= .50 
+Episode 7= .50 
+Episode 8= .75 
+Dads of Disability: Stories for, by, and about fathers of children who 
+experience disability (and the women who love them!) (2014) 
+Gary M. Dietz &amp; 
+Beth Gallob Book 248 4.25 
+Forever Boy: A Mother’s Memoir for Autism and Finding Joy (2022) Kate Swenson Book 288 4.75 
+Helping Your Hyperactive ADD Child (1997) John F. Taylor Ph.D. Book 496 
+Converts into more than 
+8 hours long based on the 
+number of pages, so it 
+will only count as 8 
+alternative training hours, 
+per policy. 
+I Am Sam (2001) Sean Penn Movie 132 2.25 
+Late-talking Children (1998) Thomas Sowell Book 191 3.25</pre>
+        </details>
+        
+        <details class="page-detail">
+          <summary>Page 4</summary>
+          <pre>3 
+ 
+Love on the Spectrum 
+(Season 1:2019) 
+(Season 2:2021) Cian O&#x27;Clery 
+TV Series 
+(Netflix) 
+Varies depending 
+on the episode or 
+if watching the 
+entire series 
+225 (Season 1) 
+270 (Season 2) 
+Varies depending on the 
+episode or if watching the 
+entire series 
+3.75 (Season 1) 
+4.5 (Season 2) 
+Monday Coffee and Other Stories of Mothering Children with Special 
+Needs (2013) 
+Darolyn Lyn Jones &amp; 
+Liz Whieacre Book 274 4.5 
+Out Of My Mind (2012) Sharon M. Draper Book 320 5.5 
+Signing with a heavy hand and heart, Love 
+Mommy: A journey through fetal alcohol syndrome 
+(2013) 
+Sondra A. Torres &amp; 
+Miss Chanel E. Torres Book 286 5 
+Spastic Diplegia--Bilateral Cerebral Palsy: Understanding the Motor 
+Problems, Their Impact on Walking, and Management Throughout Life: A 
+Practical Guide for Families (2020) Lily Collison, MA, MSc Book 368 6.25 
+Ten Things – Every Child with Autism Wishes You Knew: Updated and 
+Expanded Edition (2012) Ellen Notbohm Book 200 3.25 
+The Complete IEP Guide: How to Advocate for Your Special Ed Child 
+(2020) Lawrence M. Siegel Book 384 6.5 
+The Einstein Syndrome: Bright Children Who Start Late (2002) Thomas Sowell Book 232 4</pre>
+        </details>
+        
+        <details class="page-detail">
+          <summary>Page 5</summary>
+          <pre>4 
+ 
+The Everything Parents’ Guide to Sensory Integration Disorder (2018) Terri Mauro Book 298 5 
+The Hidden Child: Youth With Autism (Youth with Special Needs) (2014) Sherry Bonice Book 128 2 
+The Kid **VERY GRAPHIC** (2011) Sapphire Book 374 6 
+The Loving Push: How Parents &amp; Professionals Can Help Spectrum Kids 
+Become Successful Adults (2016) 
+Temple Grandin Ph.D. &amp; 
+Debra Moore Ph.D. Book 280 4.75 
+The Misunderstood Child: Understanding and Coping with Your Child&#x27;s 
+Learning Disabilities (1998) Larry B. Silver M.D. Book 432 7 
+The Nemechek Protocol for Autism and Developmental Disorders: A 
+How-To Guide For Restoring Neurological Function-2nd Edition (2022) 
+Dr. Patrick Nemechek &amp; 
+Jean Nemechek Book 314 5.25 
+The Unbreakable Boy: A Father’s Fear, a Son&#x27;s Courage, and a Story of 
+Unconditional Love (2014) Scott Michael LeRette Book 242 4 
+The Way I See It: A Personal Look at Austism-5th Edition (2020) Dr. Temple Grandin Book 400 6.5 
+Trying Differently Rather Than Harder: Fetal Alcohol Spectrum Disorders 
+(2017) Diane Malbin Book 84 1.5 
+Uniquely Human-A Different Way of Seeing Autism (2016) Dr. Barry M. Prizant Book 272 4.5</pre>
+        </details>
+        
+    </section>
+    
+    <section id="diagnosis" class="category">
+      <h2>Diagnosis</h2>
+      <p class="meta">PDF pages 6–9</p>
+      
+        <details class="page-detail">
+          <summary>Page 6</summary>
+          <pre>5 
+ 
+DIAGNOSIS 
+TITLE 
+AUTHOR/DIRECTOR/ 
+PRODUCER/ACTOR 
+BOOK/ 
+MOVIE 
+# OF 
+PAGES/LENGTH/ 
+MINUTES CREDIT HOURS 
+ADHD Raising an Explosive Child: The 7 Skills of Positive Parenting to 
+Empower Kids With ADHD. Learn Here the Emotional Control Strategies to 
+Help Your Children Self Regulate and Thrive (2020) Joanna Brain Book 180 3 
+A Practical Guide to Complex PTSD (2020) Arielle Schwartz, PhD Book 190 3.25 
+Brainstorm: The Power and Purpose of the Teenage Brain (2014) Daniel Siegel Book 352 6 
+But He Spit in my Coffee (2022) Keri Williams Book 329 5.5 
+Complex PTSD: From Surviving to Thriving (2013) Pete Walker Book 307 5 
+Creating a Better Brain with Neuroplasticity: A Manual for Mamas (2019) Debbie Pearl Book 280 4.75 
+Driven To Distraction: Recognizing and Coping with Attention Deficit 
+Disorder (2011) Dr. Hallowell &amp; Dr. Ratey Book 285 4.75 
+Fostering Changes: Myth, Meaning and Magic Bullets in Attachment 
+Theory – 3rd edition (2005) Richard J Delaney, Ph.D. Book 141 2.25 
+How To Help Your Child Clean Up Their Mental Mess: A Guide to Building 
+Resilience and Managing Mental Health (2023) Dr. Caroline Leaf Book 256 4.25 
+I Hate You-Don’t Leave Me: Understanding the Borderline Personality 
+(2014) 
+Jerold J. Kreisman, MD &amp; Hal 
+Straus Book 288 4.75 
+If Your Adolescent Has Depression or bipolar disorder: An Essential 
+Resource for Parents (2005) 
+Dwight L. Evans and Linda 
+Wasmer Book 208 3.5 
+Keys to Parenting a Child with Attention Deficit Disorder (2000) 
+Barry McNamara and 
+Francine McNamara Book 208 3.5</pre>
+        </details>
+        
+        <details class="page-detail">
+          <summary>Page 7</summary>
+          <pre>6 
+ 
+Kids in the Syndrome Mix of ADHD, LD, Asperger&#x27;s, Tourette&#x27;s, Bipolar and 
+More!: The One Stop Guide (2007) 
+Martin L. Kutscher, Robert R. 
+Wolff, and Book 224 4 
+Oppositional Defiant Disorder: Comprehensive Guide to Managing and 
+Resolving ODD in Children and a Host of Practical Exercises to Turn Them 
+into Happy Children and Yourselves into Peaceful Parents (2022) Monica Payne Book 123 2 
+Out of Sync Child Has Fun (2006) Carol Stock Kranowitz, M.A. Book 352 6 
+Raising A Moody Child: How to Cope with Depression and Bipolar Disorder 
+(2003) Mary A Fristad Book 260 4.25 
+Raising Worry-Free Girls: Helping your Daughter Feel Braver, Stronger, and 
+Smarter in an Anxious World (2019) Sissy Goff, Carlos Whittaker Book 224 3.75 
+Scattered Minds: The Origins and Healing of Attention Deficit Disorder 
+(2019) Gabor Mate Book 368 6.25 
+Stop Walking on Eggshells: Taking Your Life Back When Someone You Care 
+About Has Borderline Personality Disorder (2010) 
+Paul T. Mason, MS &amp; Randy 
+Kreger Book 288 4.75 
+Taking Charge of ADHD: The Complete Authoritative Guide for Parents 
+(2020) Russell A. Barkley Ph.D. Book 363 6 
+The Defiant Child: A Parent&#x27;s Guide to Oppositional Defiant Disorder 
+(1997) Douglas A. Riley Book 208 3.5 
+The Everything Parents&#x27; Guide to ADHD in Children (2020) 
+Carole Jacobs &amp; 
+Isadore Wendel Book 304 5 
+The Oasis Guide to Asperger Syndrome Advice, Support, Insight, &amp; 
+Inspiration - (2016) Patricia Romanowski Book 486 8 
+The Out of Sync Child (1998) Carol Stock Kranowitz, M.A. Book 386 6.5 
+The Ups and Downs of Raising a Bipolar Child (2007) 
+Judith Lederamn and 
+Candida Fink, M.D. Book 322 5.2 
+Thriving with ADHD (2018) Kelli Miller Book 130 2.25</pre>
+        </details>
+        
+        <details class="page-detail">
+          <summary>Page 8</summary>
+          <pre>7 
+ 
+Under Pressure (2019) Lisa Damour Book 304 5 
+When Love is Not Enough: Mastering Steps to Reach Children (2005) Nancy Thomas DVD 424 7 
+8-Week Series on Parenting Neurodivergence Week 1: Introduction to 
+Neurodivergence Training 1.5 
+8-Week Series on Parenting Neurodivergence Week 2: Different Brains Training 1.5 
+8-Week Series on Parenting Neurodivergence Week 3: Sensory Differences Training 1.5 
+-Week Series on Parenting Neurodivergence Week 4: Communication 
+Differences Training 1.5 
+8-Week Series on Parenting Neurodivergence Week 5: Learning &amp; Play 
+Differences Training 1.5 
+8-Week Series on Parenting Neurodivergence Week 6: Mental Health Training 1.5 
+8-Week Series on Parenting Neurodivergence Week 7: Education &amp; 
+Advocacy Training 1.5 
+8-Week Series on Parenting Neurodivergence Week 8: Adulthood Training 1.5 
+CANS Assessment Support Group 2 
+Autism Training Training 6 
+Because They Waited Training 2.5 per module 
+QPR: Suicide Prevention Training Training 2 
+Seizure Training for School Personnel by Epilepsy Foundation of America Training 1 
+Setting Healthy Boundaries in Relationships Trainer Jaymi Dormaier, LMSW Training 1 
+Understanding Anxiety Training 1</pre>
+        </details>
+        
+        <details class="page-detail">
+          <summary>Page 9</summary>
+          <pre>8 
+ 
+Understanding Protective Factors: The Building Blocks of Resilience Webinar 1 
+Understanding Psychotropic Medicines Training 1 
+Understanding Why Youth Run &amp; How You Can Help Training 30 minutes=0.5 
+Wired for survival: How Trauma Affects the Developing Brain Support Group 1.5</pre>
+        </details>
+        
+    </section>
+    
+    <section id="lifelong-success" class="category">
+      <h2>Lifelong Success</h2>
+      <p class="meta">PDF pages 10–12</p>
+      
+        <details class="page-detail">
+          <summary>Page 10</summary>
+          <pre>9 
+ 
+ 
+LIFELONG SUCCESS 
+TITLE 
+AUTHOR/DIRECTOR/ 
+PRODUCER/ACTOR 
+BOOK/MOVIE/ 
+DOCUMENTARY 
+# OF PAGES/ 
+LENGTH/ 
+MINUTES CREDIT HOURS 
+A Chance in the World: An Orphan Boy, a Mysterious Past, and How He 
+Found a Place Called Home (2012) Steve Pemberton Book 272 4.5 
+A Chance in the World (2018) Mark Vadik Movie 105 1.75 
+America Yves Simoneau Movie 89 1.5 
+Anatomy of the Soul (2010) Curt Thompson Book 304 5 
+All Rise: For the Good of the Children – (2005) 
+<a href="https://allriseforchildren.com/watch-the-film/" target="_blank" rel="noopener">https://allriseforchildren.com/watch-the-film/</a> Olive Talley Documentary 75 1.25 
+A Place Called Home: A Memior(2022) David Ambroz Book 384 6.5 
+Building Bounce, How to Grow Emotional Resilience(2020) 
+Marcus Warner and 
+Stefanie Hinman Book 170 2.75 
+Courage To Soar: A Body in Motion, A Life in Balance 2016) Simone Biles Book 256 4.25 
+Finding Me: A Memoir Viola Davis Book 304 5 
+Fostering: One Woman&#x27;s Powerful Story of Finding Faith &amp; Family 
+Through Foster Care (2022) Tori Hope Peterson Book 176 3 
+From The Foster House To The White House (2020) Terrence Williams Book 208 3.5 
+Hidden: Betrayed, Exploited and Forgotten, How One Boy Overcame the 
+Odds (2008) Cathy Glass Book 368 6.25 
+Hope&#x27;s Boy (2009) Andrew Bridge Book 336 5.5</pre>
+        </details>
+        
+        <details class="page-detail">
+          <summary>Page 11</summary>
+          <pre>10 
+ 
+I Beat the Odds: From Homelessness, to the Blindside and Beyond) 
+(2012) Michael Oher Book 278 4.75 
+I am Possible: A Story of Survival, a Tuba, and the Small Miracle of a Big 
+Dream (2021) Richard Antoine White Book 256 4.25 
+Lifemark (2022) Kevin Peoples(director) Movie 120 2 
+Lion (2016) Garth Davis Movie 118 2 
+Now I Am Known: How a Street Kid Turned Foster Dad Found 
+Acceptance and True Worth (2022) Peter Mutabazi Book 224 3.75 
+Part of the Family: God&#x27;s Foster and Adopted Children (2012) Merle Burkholder Book 84 1.5 
+Redefining Normal: How Two Foster Kids Beat The Odds and Discovered 
+Healing, Happiness and Love (2020) Justin &amp; Alex Black Book 312 5.25 
+Setting the Bar: Preparing our Kids to Thrive in an Era of Distraction, 
+Dependency, and Entitlement (2021) Shane Trotter Book 314 5.25 
+The Blindside (2009) 
+John Lee Hancock 
+(Director) Movie 129 2.25 
+Two Plus Two is One (2011) Serenity James Book 144 2.5 
+Gang Awareness Training 0.5 
+How to Help Students Experiencing Dating Violence Training 2 
+Human Trafficking 201: Refresher on Red Flags &amp; Updates on Legislation Training 0.5 
+Human Trafficking Awareness Training 1 
+The Halo Project by Dr. Karyn Purvis and Dr. David Cross Support Group 2 hours 
+Sexual Abuse Training 6 
+Sexual Abuse (Pre-Work Required) Training 6 
+Sexual Abuse Training Support Group 1.5 
+Sleep Basics and Bedtime Routine 1 hour Training 1</pre>
+        </details>
+        
+        <details class="page-detail">
+          <summary>Page 12</summary>
+          <pre>11 
+ 
+Small Wins Add Up, How to Build New Habits In 2025 Webinar 1 
+Special Education Hacks: Making IEPs Work for Students in Foster Care Training 1 
+Students Experiencing Homelessness: Awareness and Understanding Training 0.5 
+Suicide Prevention Guide Training (Save) Training 1.5 
+The Halo Project by Dr. Karyn Purvis and Dr. David Cross Support Group 2 
+The Invisible Suitcase: Meeting the Needs of Traumatized Children Training 2.5 
+Trauma Sensitive Parenting Training 1</pre>
+        </details>
+        
+    </section>
+    
+    <section id="parenting-managing-behaviors" class="category">
+      <h2>Parenting / Managing Behaviors</h2>
+      <p class="meta">PDF pages 13–29</p>
+      
+        <details class="page-detail">
+          <summary>Page 13</summary>
+          <pre>12 
+ 
+PARENTING/MANAGING BEHAVIORS 
+TITLE 
+AUTHOR/DIRECTOR/ 
+PRODUCER/ACTOR 
+BOOK/MOVIE/ 
+DOCUMENTAR
+Y 
+/DVD 
+# OF PAGES/ 
+LENGTH 
+/MINUTES CREDIT HOURS 
+10 Days to a Less Defiant Child: The Breakthrough Program for 
+Overcoming Your Child&#x27;s Difficult Behaviors (2006) Jeffrey Bernstein PhD. Book 304 5 
+1-2-3 Magic in the Classroom: Effective Discipline for Pre-K through 
+Grade 8 (2nd edition) (2010) 
+Thomas W. Phelan &amp; Sarah 
+Jane Schonour Book 288 4.75 
+1-2-3 Magic: Effective Discipline for Children 2-12 (2016) Thomas Phelan Book 224 3.75 
+1-2-3 Magic: Managing Difficult Behavior in Children 2- 12 - (2012) 
+Thomas Phelan; Child 
+Management (Firm); 
+ParentMagic (Firm) DVD 120 2 
+15-minute Counseling Techniques that Work by Allison Edwards 
+(2020) Allison Edwards Book 73 1.25 
+A Child&#x27;s Work: The Importance of Fantasy Play (2005) Vivian Gussin-Paley Book 111 1.75 
+A Guide to Gender: The Social Justice Advocate’s Handbook (2nd 
+edition) (2013) Sam Killermann Book 313 5.25 
+A New Kid by Friday: How to Change Your Child’s Attitude, Behavior 
+&amp; Character in 5 Days (2012) Dr. Kevin Leman Book 289 5</pre>
+        </details>
+        
+        <details class="page-detail">
+          <summary>Page 14</summary>
+          <pre>13 
+ 
+Angry Kids: Understanding and Managing the Emotions that 
+Control Them (2001) Dr Richard L Berry Book 241 4 
+Atlas of the Heart: Mapping Meaningful Connection and the 
+Language of Human Experience (2021) Brene Brown Book 336 5.5 
+Atlas of the Heart: Mapping Meaningful Connection and the 
+Language of Human Experience Brene Brown HBO Series 300 5 
+Attachment-Focused Parenting: Effective Strategies to Care for 
+Children (2009) Daniel Hughes PhD Book 196 3.5 
+Behavioral Challenges in Foster Care- Washington DSHS 
+Gary Benton 
+<a href="https://www.youtube.com/" target="_blank" rel="noopener">https://www.youtube.com/</a>
+watch?v=EG14nLqW1kA Video 58 1 
+Better Than Good Hair: The Curly Girl Guide to Healthy, Gorgeous 
+Natural Hair! (2013) 
+Nikki Walton &amp; Ernessa T. 
+Carter Book 224 1.75 
+Beyond Consequences, Logic, and Control: A Loved Based Approach 
+to Helping Children with Severe Behaviors (2009) 
+Heather Forbes, LCSW, B. 
+Bryan Post 
+Book 152 2.5 
+Born for Love: Why Empathy is Essential--and Endangered (2011) 
+Bruce D. Perry 
+Book 384 6.5 
+Boys Will Be Boys: Breaking the Link Between Masculinity &amp; 
+Violence (2019) ` Book 353 6 
+Buck (2011) Cindy Meehl (Director) Movie 88 1.5</pre>
+        </details>
+        
+        <details class="page-detail">
+          <summary>Page 15</summary>
+          <pre>14 
+ 
+CBT Toolbox for Children &amp; Adolescents (2020) 
+ Lisa Week Phifer, DEd, 
+NCSP Amanda K Crowder, 
+MSW, LCSW, Tracy 
+Elsenraat, MA,LPC,ATR-BC 
+and Rober Hull EDS, MEd, 
+NCSP Book 252 4.25 
+Changeable: How Collaborative Problem Solving Changes Lives at 
+Home, School &amp; Work J. Stuart Ablon, Ph.D. Book 237 4 
+Chocolate Hair Vanilla Care: A Parent&#x27;s Guide to Beginning Natural 
+Hair Styling (2014) Rory Mullen Book 104 1.75 
+Connections Over Compliance: Rewiring Our Proceptions of 
+Discipline (2020) Lori L. Desautels, Ph.D. 
+Book (from RAPT 
+Conference) 312 5.25 
+Creative Correction, Extraordinary ideas for everyday discipline 
+(2005) Lisa Whelchel Book 384 6.5 
+Dare to Love: The Art of Merging Science and Love into Parenting 
+Children with Difficult Behaviors (2009) Heather T Forbes Book 147 2.5 
+Deep Brain Learning: Pathways to Potential with Challenging Youth 
+(2009) 
+Brendtro PhD, Mitchell EdD, 
+McCall, EdD Book 169 2.75 
+De-escalation Techniques in Foster Care - Washington DSHS 
+Gary Benton 
+<a href="https://www.youtube.com/" target="_blank" rel="noopener">https://www.youtube.com/</a>
+watch?v=BL9mF7oCD8c&amp;a
+mp;x-yt-
+cl=85114404&amp;amp;feature=
+player_detailpage&amp;amp;x-
+yt-ts=1422579428 Video 62 1</pre>
+        </details>
+        
+        <details class="page-detail">
+          <summary>Page 16</summary>
+          <pre>15 
+ 
+Discipline That Connects with Your Child’s Heart: Building Faith, 
+Wisdom, and Character in the Messes of Daily Life Jim and Lynne Jackson Book 320 5.25 
+Discipline Your Kids with Positive Parenting: A Practical Guide to 
+Building Cooperation and Connecting with Your Child (2020) Nicole Libin PhD Book 180 3 
+Easy to Love, Difficult to Discipline: The 7 Basic Skills for Turning 
+Conflict into Cooperation (2001) Becky A. Bailey, Ph.D. Book 304 5 
+Families First: Your Step-by-Step Plan for Creating a Phenomenal 
+Family (2005) Dr. Phil McGraw Book 304 5 
+Far From the Tree: Parents, Children and the Search for Identity 
+(2013) NOTE: See alternative 
+training guidelines Andrew Solomon Book 976 
+16.5 *NOTE: Can only 
+count up to 8 alternative 
+training hours annually) 
+Foster Parent College Trainings 
+**NOTE: There is a cost associated with these trainings 
+<a href="https://www.fosterparentc" target="_blank" rel="noopener">https://www.fosterparentc</a>
+ollege.com/ website 
+Varies 
+depending on 
+training 
+completed 
+Varies depending on 
+training completed 
+Gentle Discipline: Using Emotional Connection--Not Punishment--to 
+Raise Confident, Capable Kids (2017) Sarah Ockwell-Smith Book 272 4.5</pre>
+        </details>
+        
+        <details class="page-detail">
+          <summary>Page 17</summary>
+          <pre>16 
+ 
+Good Inside: A Guide to Becoming the parent You Want to Be 
+(2022) Dr. Becky Kennedy Book 336 5.5 
+Gus Chronicles: Reflections of an abused kid-3rd edition (2012) Charles Appelstein, MSW Book 145 2.5 
+Habits of the Household: Practicing the Story of God in Everyday 
+Family Rhythms (2021) Justin Whitmel Earley Book 240 4 
+Having A New Kid by Friday: How to Change Your Child’s Attitude, 
+Behavior, and Character in 5 Days (2012) Dr. Kevin Leman Book 304 5.25 
+Healthy Sleep Habits: Happy Child (2015) Marc Weissblueth, M.D. Book 175 3 
+Help for Billy: A Beyond Consequences Approaching to Helping 
+Challenging Children in the Classroom (2012) Heather T. Forbes Book 226 3.75 
+Help Yourself for Teens: Real-Life Advice for Real- Life Challenges 
+(2005) Dave Pelzer Book 208 3.5 
+How to Do Homework Without Throwing Up (2017) 
+Trevor Romain and 
+Elizabeth Verdick Book 72 1.25 
+How To Parent Your Anxious Toddler (2015) Natasha Daniels Book 224 3.75 
+How To Talk So Kids Will Listen and Listen So Kids Will Talk (2012) 
+Adele Faber &amp; Elaine 
+Mazlish Book 234 4 
+How to Talk So Little Kids Will Listen: A Survival Guide to Life with 
+Children ages 2- 7 (2017) 
+Adele Faber and Elaine 
+Mazlish Book 432 7.25</pre>
+        </details>
+        
+        <details class="page-detail">
+          <summary>Page 18</summary>
+          <pre>17 
+ 
+How To Talk So Teens Will Listen and Listen So Teens Will Talk 
+(2006) 
+Adele Faber and Elaine 
+Mazlish Book 196 3.25 
+How to Talk to Siblings without Rivalry: How to Help Children Live 
+Together so you can Live too (2012) 
+Adele Faber and Elaine 
+Mazlish Book 244 4 
+How to Talk When Kids Won’t Listen (2021) Joanna Fabar Book 400 6.5 
+Hunt, Gather, Parent: What Ancient Cultures Can Teach Us About 
+the Lost Art of Raising Happy, Helpful Little Humans (2021) Michaeleen Doucleff Book 352 5.75 
+Infant Massage: A Handbook for Loving Parents (2017) Vimala Schneider Book 223 3.75 
+Integrative Parenting: Strategies for Raising Children Affected by 
+Attachment Trauma 1st Edition (2014) 
+by Debra Wesselmann, 
+Cathy Schweitzer, Stefanie 
+Armstrong Book 160 2.75 
+It&#x27;s Just a Phase-So Don&#x27;t Miss It: Why Every Life Stage of a Kid 
+Matters and at least 13 Things Your Church Should Do About It 
+(2015) Reggie Joiner &amp; Kristen Ivy Book 251 4.25 
+It&#x27;s OK Not to Share and Other Renegade Rules for Raising 
+Competent and Compassionate Kids (2012) Heather Shumaker Book 400 6.75 
+Keys to Parenting Your Teenager-2nd edition Barron Parenting Keys 
+(2012) Don Fontenelle Ph.D. Book 228 4 
+Let Them Play (2015) Jeff A. Johnson Book 240 4 
+Like Arrows (2018) Kevin Peoples Movies 100 1.75</pre>
+        </details>
+        
+        <details class="page-detail">
+          <summary>Page 19</summary>
+          <pre>18 
+ 
+Lisa Murphy on Play: The Foundation of Children&#x27;s Learning (2016) Lisa Murphy Book 192 2.25 
+Little Girls Can Be Mean: Four Steps to Bully-proof Girls in the Early 
+Grades (2006) 
+Michelle Anthony &amp; Reyna 
+Lindert Book 275 4.5 
+Love and Logic Magic for Early Childhood: Practical Parenting From 
+Birth to Six Years (2000) 
+Jim Fay, Charles Fay, &amp; 
+Charles Fay Ph.D. Book 175 3 
+Love Centered Parenting: The No-Fail Guide to Launching Your Kids 
+(2021) Crystal Paine Book 219 3.75 
+Love me Feed me: The adoptive parents guide to ending the worry 
+about weight, picky eating, power struggles and more (2012) Katharine Rowell, MD Book 354 6 
+Loving Our Kids on Purpose: Making a Heart-to-Heart Connection 
+(2013) Danny Silk Book 185 3 
+Loving Parents: Raising Hurt Children (2014) Richard Sudsberry Book 150 2.5 
+Managing Emotional Mayhem: The Five Steps for Self-Regulation 
+(2011) Becky Bailey 168 2.75 
+Mothering Our Boys (US Edition): A Guide for Moms of Sons (2018) Maggie Dent Book 289 4.75 
+New Family Values (audio book) (2018) Andrew Solomon Book 375 6.25 
+No More Meltdowns: Positive Strategies for 
+Managing and Preventing Out-of-Control Behavior (2008) Jed Baker Book 150 2.5</pre>
+        </details>
+        
+        <details class="page-detail">
+          <summary>Page 20</summary>
+          <pre>19 
+ 
+No Such Thing as a Bad Kid (2017) Charlie Appelstein Book 465 7.75 
+No: Why Kids--of All Ages--Need to Hear It and Ways Parents Can 
+Say It (2007) Davide Walsh Book 336 5.5 
+No-Drama Discipline: The Whole-Brain Way to Calm the Chaos and 
+Nurture Your Child&#x27;s Developing Mind (2014) 
+Daniel J. Siegel and Tina 
+Payne Bryson Book 288 4.75 
+Nurture Shock: New Thinking About Children (2011) 
+Po Bronson &amp; Ashley 
+Merryman Book 352 6 
+On Becoming Babywise: Giving Your Infant the Gift of Nighttime 
+Sleep (2017) 
+Dr. Robert Bucknam M.D. &amp; 
+Garry Ezzo, Ph. D. Book 279 4.75 
+On Becoming Preteen Wise: Parenting Your Child from 8-12 Years 
+(2001) 
+Gary Ezzo, Robert Bucknam 
+` Book 240 4 
+Parenting from the Inside Out (2013) 
+Daniel Siegel and Mary 
+Hartzell Book 272 4.5 
+P is for Positivity Diamond Miller Book 29 .75 
+Parenting: Getting It Right (2023) Andy &amp; Sandy Stanley Book 240 4 
+Parenting Teens with Love &amp; Logic (2020) Foster Cline Book 303 5 
+Parenting the Strong-Willed Child: The Clinically Proven Five-Week 
+Program for Parents of Two-Six (2010) 
+Rex Forehand &amp; Nicholas 
+Long Book 228 5 
+Parenting With Love and Logic (2006) Foster W. Cline and Jim Fay Book 271 4.5</pre>
+        </details>
+        
+        <details class="page-detail">
+          <summary>Page 21</summary>
+          <pre>20 
+ 
+Parenting with Scripture: A Topical Guide for Teachable Moments 
+(2012) Kara Durbin Book 256 4.25 
+Play: How It Shapes the Brain, Opens the Imagination, and 
+Invigorates the Soul (2010) Stuart Brown, M.D. Book 240 4 
+Positive Behaviors Activities for Kids: 50 Fun and Engaging Exercises 
+to Help Kids Make Good Choices at School and Beyond Stacey Spensley Book 132 2.25 
+Positive Child Guidance (2015) Darla Ferris Miller Book 384 6.5 
+Positive Discipline for Teenagers (2012) Jane Nelsen &amp; Lynn Lott Book 430 7 
+Positive Discipline: The Classic Guide to Helping Children Develop 
+Self-Discipline, Responsibility, Cooperation and Problem-solving 
+Skills (2006) Jane Nelsen, Ed. D. Book 384 6.5 
+Practical Tools for Foster Parents (Common Sense Parenting) (2011) Lana Temple-Plotz Book 309 5 
+Raising A Modern-Day Knight: A Father&#x27;s Role in Guiding His Son to 
+Authentic Manhood (2007) Robert Lewis Book 194 3.25 
+Raising Emotional Strong Boys: Tools Your Son Can Build on for Life 
+(2022) David Thomas Book 192 3.25</pre>
+        </details>
+        
+        <details class="page-detail">
+          <summary>Page 22</summary>
+          <pre>21 
+ 
+Raising Good Humans: A Mindful Guide to Breaking the Cycle of 
+Reactive Parenting and Raising Kind, Confident Kids (2019) Hunter Clark-Fields, MSAE Book 184 3 
+Raising Kids with Big, Baffling Behaviors: Brain-Body-Sensory 
+Strategies That Really Work (2023) Robyn Gobbel Book 272 4.5 
+Raising the Challenging Child: How to Minimize Meltdowns, Reduce 
+Conflicts, and Increase Cooperation (2020) 
+Karen Doyle Bulkwalter 
+Debbie Reed 
+Wendy Lyons Sunshine Book 272 4.5 
+Raising Worry-Free Girls: Helping Your Daughter Feel Braver, 
+Stronger, and Smarter in an Anxious World (2019) 
+Sissy Golf &amp; Carlos 
+Whittaker Book 224 3.75 
+Raising Your Spirited Child: A Guide for Parents 
+Whose Child Is More Intense, Sensitive, Perceptive, (2015) Mary Sheedy Kurcinka Book 496 8.5 
+Reclaim Compassion: The Adoptive Parent&#x27;s Guide to Overcoming 
+Blocked Care with Neuroscience and Faith (2023) 
+Lisa C. Qualls &amp; Melissa 
+Corkum Book 240 4 
+Reclaiming Conversation: The Power of Talk in a Digital Age (2016) Sherry Turkle Book 448 7.5 
+Reclaiming Youth at Risk: Futures of Promises (2019) Dr. Larry K. Brendtro 
+Book (from RAPT 
+Conference) 200 3.25</pre>
+        </details>
+        
+        <details class="page-detail">
+          <summary>Page 23</summary>
+          <pre>22 
+ 
+Relational Crisis Intervention- Tension Phase 
+Mike Woods 
+<a href="https://www.youtube.com/" target="_blank" rel="noopener">https://www.youtube.com/</a>
+watch?v=cO5e2Acf8oY&amp;am
+p%3Bx-yt-
+cl=85114404&amp;amp%3Bfeatu
+re=player_detailpage&amp;amp
+%3Bx-yt-ts=1422579428 Video 45 0.75 
+Safe: A Memoir of Fatherhood, Foster Care, and the Risk We Take 
+for Family Book 304 5 
+Safe Harbor (2009) Jerry Jameson Movie 89 1.5 
+Say Goodbye to Whining, Complaining, and Bad Attitudes... in You 
+and Your Kids Paperback (2000) 
+Scott Turansky &amp; Joanne 
+Miller Book 240 4 
+Scattered to Focused: Smart Strategies to Improve Your Child&#x27;s 
+Executive Functioning Skills (2021) Zac Grisham, Book 210 3.5 
+Screen Kids: 5 Relational Skills every Child Needs in a Tech-Driven 
+World (2020) Gary Chapmen Book 208 3.25 
+Setting Limits with Your Strong-Willed Child, Revised and Expanded 
+2nd Edition: Eliminating Conflict by Establishing CLEAR, Firm, and 
+Respectful Boundaries (2013) Robert J. Mackenzie Book 329 5.5 
+Siblings Without Rivalry, How to Help Your Children Live Together 
+So You Can Live Too (2012) 
+Adele Faber &amp; Elaine 
+Mazlish Book 219 3.75</pre>
+        </details>
+        
+        <details class="page-detail">
+          <summary>Page 24</summary>
+          <pre>23 
+ 
+Smart but Scattered Teens: The &quot;Executive Skills&quot; Program for 
+Helping Teens Reach Their Potential 1st Edition (2012) 
+Richard Guare PhD, Peg 
+Dawson EdD, Colin Guare Book 293 5 
+ Social Animals (2018) Jonathan Ignatius Green 
+Documentary - 
+Movie 86 1.5 
+Social Dilemma Jeff Orlowski Movie 94 1.5 
+Solve Your Child’s Sleep Problems (2006) Richard Ferber Book 464 7.75 
+Speaking of Boys: Answers to the Most Asked Questions About 
+Raising Sons (2000) 
+Michael Thompson, Joanne 
+Wyckoff Book 352 5.75 
+Strong Fathers, Strong Daughters: 10 Secrets Every Father Should 
+Know (2017) Meg Meeker M.D. Book 288 4.75 
+Surviving Your Adolescents: How to Manage-and Let Go of-Your 13-
+18 Year Olds (2012) Thomas W. Phelan Book 176 3 
+The 5 Love Languages of Children (2016) 
+Gary Chapman &amp; Ross 
+Campbell Book 221 3.75 
+The A-Z of Therapeutic Parenting (2018) Sarah Naish Book 344 5.75 
+The Anger Trap: Free Yourself from the Frustrations that Sabotage 
+Your Life (2003) Les Carter, Frank B. Minirth Book 240 4 
+The Art of Parenting 
+<a href="https://www.familylife.com" target="_blank" rel="noopener">https://www.familylife.com</a>
+/parenting/ Website 
+Varies 
+depending on 
+training 
+completed 
+Varies depending on 
+training completed</pre>
+        </details>
+        
+        <details class="page-detail">
+          <summary>Page 25</summary>
+          <pre>24 
+ 
+The Baby Book- Everything you need to know about your baby from 
+birth-2 (2014) William and Martha Sears Book 704 8 
+The Boy Crisis: Why Our Boys Are Struggling and What We Can Do 
+About It (2018) 
+Warren Farrell Ph. D &amp; John 
+Gray Book 368 6.25 
+The Connected Adult Karyn Purvis PHD Book 192 3.25 
+The Connected Child (2013) 
+Kathryn Purvis PHD 
+David Cross PHD, Book 234 5 
+The Connected Parent: Real Life Strategies for Building Trust and 
+Attachment (2020) 
+Lisa Qualls &amp; Dr. Kathryn 
+Purvis Book 192 3.25 
+The Connected Therapist Marti Smith Book 235 4 
+The Explosive Child: A New Approach for 
+Understanding and Parenting Easily Frustrated, (2014) Ross W. Greene Book 320 5.25 
+The Father Connection: 10 Qualities of the Heart That Empower 
+Your Children to Make Right Choices (1996) Josh McDowell Book 208 2.5 
+The 5 Love Languages of Teenagers: The Secret to Loving Teens 
+Effectively (2016) Gary Chapman Book 304 5 
+The Foster Parenting Toolbox Kim Phagan-Hansel Book 464 7.75 
+The Good Enough Teen: Raising Adolescents with Love and 
+Acceptance (2005) Brad E. Sachs, Ph. D Book 330 3.5 
+The Greater Behavior Breakdown (2009) B. Bryan Post Book 192 3.25</pre>
+        </details>
+        
+        <details class="page-detail">
+          <summary>Page 26</summary>
+          <pre>25 
+ 
+The Happiest Toddler on the Block: How to Eliminate 
+Tantrums and Raise a Patient, Respectful, and Cooperative 
+One- to Four-Year-Old (2008) Harvey Karp Book 336 5.5 
+The Hope-Filled Parent (2008) Michael Trout Audiobook 55 1 
+The Importance of Child Play as a Human Right (2022) Vivien L. Geneser Book 170 2.75 
+The Kids We Lose-Documentary (2018) 
+Lone Wolf Media/Lives in 
+the Balance Movie 90 1.5 
+The National Foster Parent Association Institute Training Institute <a href="https://www.nfpati.org/" target="_blank" rel="noopener">https://www.nfpati.org/</a> Training site 
+Varies 
+depending on 
+training 
+completed 
+Varies depending on 
+training completed 
+The New Strong-willed Child: Birth Through Adolescence – (2014) Dr. James C. Dobson Book 219 3.75 
+The Parent Test-TV Series (2022) TV Series 
+Season 1: 8 
+episodes; 60 min 
+each (8 hours if 
+entire season 
+watched) 
+8 hours (if entire season 
+watched) 
+The Power of Play: Learning What Come Naturally David Elkind, Ph.D. Book 256 4.25 
+The Power of Showing Up: How Parental Presence Shapes Who Our 
+Kids Become and How Their Brains Get Wired (2020) 
+Daniel J. Siegel, M.D. &amp; Tina 
+Payne Bryson, Ph D. Book 256 4.25 
+The Preemie Primer: A Complete Guide for Parents of Premature 
+Babies--from Birth through the Toddler Years and Beyond (2010) Jennifer Gunter, MD Book 352 5.75</pre>
+        </details>
+        
+        <details class="page-detail">
+          <summary>Page 27</summary>
+          <pre>26 
+ 
+The Uncontrollable Child: Understand and Manage Your Child’s 
+Disruptive Moods with Dialectical Behavior Therapy Skills (2021) Matis Miller, LCSW Book 216 3.5 
+The Whole-Brain Child: 12 Revolutionary Strategies to Nurture Your 
+Child&#x27;s Developing Mind, Survive - (2011) 
+Daniel J. Siegel 
+M.D. &amp; Tina Payne Book 192 3.25 
+The Yell -Free Parent’s Guide to Discipline an Explosive Child: No-
+Drama to Discipline My Easily Frustrated Child (Raising an Explosive 
+Child) (2021) Grace Cohen Book 134 2.25 
+The Zones of Regulation; A curriculum designed to foster self-
+regulation and emotional control (2011) 
+Leah M Kuypers, MA Ed. 
+OTR/L Book 178 3 
+Time to Parent: Organizing Your Life to Bring Out the Best in Your 
+Child and You (2018) Julie Morgenstern Book 352 6 
+Toddler Discipline for Every Age and Stage: Effective Strategies to 
+Tame Tantrums, Overcome Challenges, and Help Your Child Grow - 
+(2018) 
+Aubrey Hargis and Breana 
+Sylvester PhD Book 152 2.5 
+Transforming the Difficult Child (1999) 
+Howard Glasser and 
+Jennifer Easley Book 272 4.5 
+Trust (2010) David Schwimmer Movie 106 2 
+Understanding your Teen: Shaping their Character, Face their 
+Realities - (2017) Jim Burns Book 225 3.75</pre>
+        </details>
+        
+        <details class="page-detail">
+          <summary>Page 28</summary>
+          <pre>27 
+ 
+Untangled-Guiding Teenage Girls Through the Seven Transitions 
+into Adulthood - (2017) Lisa Damour, Ph. D. Book 368 6.25 
+What Am I Feeling? - 2014 John Gottman Book 48 0.75 
+What If Everybody Understood Child Development?: Straight Talk 
+About Bettering Education and Children&#x27;s Lives (2015) Rae Pica Book 160 2.75 
+When Your Kid Is Hurting: Helping Your Child Through the Tough 
+Days (2018) Dr. Kevin Leman Book 288 4.75 
+Winning the War in Your Mind (2021) Craig Groeschel Book 160 3 
+Winning the heart of your child: 9 Keys to building a positive 
+lifelong relationship with your kids - (2019) Mike Berry Book 209 3.5 
+Wonder (2017) Stephen Chbosky Movie 113 2 
+Working with Children Who Display Physically Aggressive Behavior- 
+Washington DSHS 
+<a href="https://www.youtube.com/" target="_blank" rel="noopener">https://www.youtube.com/</a>
+watch?v=bH22z3jl5Bo&amp;t=4s Video 70 1.25 
+Your Defiant Child: 8 Steps to Better Behavior(2018) 
+Russell A. Barkley Ph.D. &amp; 
+Christine M. Benton Book 257 4.25 
+Addressing Bullying Training 1.0 
+Bullying: Recognition and Response Training 0.5 
+CPI (Crises Intervention) Training Training 3 
+Indiana&#x27;s Introduction to Early Childhood and Out of School 
+Learning Profession Mod 3 Safety Training 4</pre>
+        </details>
+        
+        <details class="page-detail">
+          <summary>Page 29</summary>
+          <pre>28 
+ 
+Licensing Requirements, Brainstorming Ways to Fill in Gaps in 
+Foster Care Program To Improve Quality Of Care Given To Foster Support Group 2 
+Mental Health Needs of Children in Foster Care Training 3 
+Open Water &amp; Ice Safety Support Group 2 
+Parenting with a Purpose Training 1 
+Pathological/Pervasive Demand Avoidance, Autism for Rural 
+Healthcare Providers Training 2 
+Professional Development Certificate in Trauma Informed Care Training 6 
+Protecting Youth: On-line Grooming, Solicitation, and Sextortion 
+Protecting Youth: Online 
+Grooming, Solicitation, and 
+Sextortion - Dubois County - 
+Home Training 2</pre>
+        </details>
+        
+    </section>
+    
+    <section id="conferences-webinars-workshops" class="category">
+      <h2>Conferences / Webinars / Workshops</h2>
+      <p class="meta">PDF pages 30–35</p>
+      
+        <details class="page-detail">
+          <summary>Page 30</summary>
+          <pre>29 
+ 
+CONFERENCES/WEBINARS/WORKSHOPS 
+2024 Every Child Symposium Face-to-Face 
+8 Magic Keys Revisited: What We’ve Learned and What’s Next – Deb Evensen, 
+MA – Webinar 
+<a href="https://campsite.bio/fasdcollaborative?fbclid=IwAR16qAL5j337ZaS3zfAx8WD-" target="_blank" rel="noopener">https://campsite.bio/fasdcollaborative?fbclid=IwAR16qAL5j337ZaS3zfAx8WD-</a>
+OwhaO-OCoEyod2fdmHpID9YbQ4SxkI0qaQY 
+Brain-Based Approach to Working with Individuals with an FASD diagnosis – 
+Julia Conkel-Ziebell Ph.D., LP – Webinar 
+<a href="https://campsite.bio/fasdcollaborative?fbclid=IwAR16qAL5j337ZaS3zfAx8WD-" target="_blank" rel="noopener">https://campsite.bio/fasdcollaborative?fbclid=IwAR16qAL5j337ZaS3zfAx8WD-</a>
+OwhaO-OCoEyod2fdmHpID9YbQ4SxkI0qaQY 
+Caregiver Success! Part 1: Parents of Children with FASD Share What Works – 
+Adrienne Bashista – Webinar 
+<a href="https://campsite.bio/fasdcollaborative?fbclid=IwAR16qAL5j337ZaS3zfAx8WD-" target="_blank" rel="noopener">https://campsite.bio/fasdcollaborative?fbclid=IwAR16qAL5j337ZaS3zfAx8WD-</a>
+OwhaO-OCoEyod2fdmHpID9YbQ4SxkI0qaQY 
+Educational Care for Children Affected by Prenatal Alcohol Exposure – Molly 
+Millians D. Ed - Webinar 
+<a href="https://campsite.bio/fasdcollaborative?fbclid=IwAR16qAL5j337ZaS3zfAx8WD-" target="_blank" rel="noopener">https://campsite.bio/fasdcollaborative?fbclid=IwAR16qAL5j337ZaS3zfAx8WD-</a>
+OwhaO-OCoEyod2fdmHpID9YbQ4SxkI0qaQY 
+FASD Across the Lifespan Training Series – 7-Webinar series - <a href="https://www.fasdcollaborative.com/ondemand" target="_blank" rel="noopener">https://www.fasdcollaborative.com/ondemand</a> - 
+FASD Collaborative Project <a href="https://www.fasdcollaborative.com/" target="_blank" rel="noopener">https://www.fasdcollaborative.com/</a> 
+FASD in a Nutshell – Susan Elsworth – webinar 
+<a href="https://campsite.bio/fasdcollaborative?fbclid=IwAR16qAL5j337ZaS3zfAx8WD-" target="_blank" rel="noopener">https://campsite.bio/fasdcollaborative?fbclid=IwAR16qAL5j337ZaS3zfAx8WD-</a>
+OwhaO-OCoEyod2fdmHpID9YbQ4SxkI0qaQY 
+FASD: Thriving in the Classroom – Sr, Suzette Fisher, SND, M.Ed., Ed.S. - 
+Webinar 
+<a href="https://campsite.bio/fasdcollaborative?fbclid=IwAR16qAL5j337ZaS3zfAx8WD-" target="_blank" rel="noopener">https://campsite.bio/fasdcollaborative?fbclid=IwAR16qAL5j337ZaS3zfAx8WD-</a>
+OwhaO-OCoEyod2fdmHpID9YbQ4SxkI0qaQY</pre>
+        </details>
+        
+        <details class="page-detail">
+          <summary>Page 31</summary>
+          <pre>30 
+ 
+All Behavior Is Communication Workshop 1.5 hours 
+Fostering NC Division of Social Services On-Demand Courses (Self-paced) <a href="https://fosteringnc.org/" target="_blank" rel="noopener">https://fosteringnc.org/</a> 
+Indiana School Mental Health Initiative Child Summit (6 hours) <a href="https://ismhi.indiana.edu/events/ishmi-whole-child-summit.html" target="_blank" rel="noopener">https://ismhi.indiana.edu/events/ishmi-whole-child-summit.html</a> 
+INF2F Heart to Heart Conference <a href="https://www.inf2f.org/heart-to-heart-conference.html" target="_blank" rel="noopener">https://www.inf2f.org/heart-to-heart-conference.html</a> 
+Insight Virtual Conference 2023 Insight Virtual Conference 2023 
+Indiana Youth Institute (IYI) Webinars <a href="https://iyi.org/webinars/" target="_blank" rel="noopener">https://iyi.org/webinars/</a> 
+ Let’s Talk Alcohol and Pregnancy – Marilyn Pierce-Bulger, APRN – Webinar 
+<a href="https://campsite.bio/fasdcollaborative?fbclid=IwAR16qAL5j337ZaS3zfAx8WD-" target="_blank" rel="noopener">https://campsite.bio/fasdcollaborative?fbclid=IwAR16qAL5j337ZaS3zfAx8WD-</a>
+OwhaO-OCoEyod2fdmHpID9YbQ4SxkI0qaQY 
+Replanted Conference <a href="https://replantedconference.org" target="_blank" rel="noopener">https://replantedconference.org</a> 
+Resiliency and Parenting a Child with FASD – Eileen Devine, LCSW – Webinar 
+<a href="https://campsite.bio/fasdcollaborative?fbclid=IwAR16qAL5j337ZaS3zfAx8WD-" target="_blank" rel="noopener">https://campsite.bio/fasdcollaborative?fbclid=IwAR16qAL5j337ZaS3zfAx8WD-</a>
+OwhaO-OCoEyod2fdmHpID9YbQ4SxkI0qaQY 
+Brain First Parenting and Executive Functioning in Individuals with FASD – 
+Eileen Devine, LCSW – Webinar 
+<a href="https://campsite.bio/fasdcollaborative?fbclid=IwAR16qAL5j337ZaS3zfAx8WD-" target="_blank" rel="noopener">https://campsite.bio/fasdcollaborative?fbclid=IwAR16qAL5j337ZaS3zfAx8WD-</a>
+OwhaO-OCoEyod2fdmHpID9YbQ4SxkI0qaQY 
+The Filled Retreat (2024) <a href="https://www.filledretreat.com/filled-east-registration/filled2023" target="_blank" rel="noopener">https://www.filledretreat.com/filled-east-registration/filled2023</a> 
+Understanding Children from Hard Places – S. Chris Troutt, LMFT – Webinar 
+<a href="https://campsite.bio/fasdcollaborative?fbclid=IwAR16qAL5j337ZaS3zfAx8WD-" target="_blank" rel="noopener">https://campsite.bio/fasdcollaborative?fbclid=IwAR16qAL5j337ZaS3zfAx8WD-</a>
+OwhaO-OCoEyod2fdmHpID9YbQ4SxkI0qaQY</pre>
+        </details>
+        
+        <details class="page-detail">
+          <summary>Page 32</summary>
+          <pre>31 
+ 
+All Behavior Is Communication - Workshop 1.5 hrs 
+Another Mallory’s Mission Adoptee Perspectives Workshop - Workshop 1.5 hrs. 
+2024 Indiana Association for Play Therapy Conference 12 hours 
+2025 Filled: A Weekend for Foster and Adoptive Moms Conference 12 hours 
+Annual Adoption Conference Conference 2 Days=12 hours 
+Bring The Joy Back to Teaching Workshop 30 Minutes=0.5 hours 
+Caps Pinwheel Breakfast Workshop 1 hour 
+Classroom Group Share Workshop 30 Minutes=0.5 hours 
+Conscious Discipline Training Workshop 30 Minutes=0.5 hours 
+Empowering Opportunity Youth: Reshaping Futures Together Workshop 1.5 hours 
+Facilitating Self Care in Children Workshop 2 hours</pre>
+        </details>
+        
+        <details class="page-detail">
+          <summary>Page 33</summary>
+          <pre>32 
+ 
+Find Out What Your Kids Already Know: Raising Kids in A Substance Glamorizing 
+World Workshop 1 hour 
+Go For the Goal Workshop 1.5 hours 
+Hope for the Journey 2025 Conference 6 hours 
+Howard County Prevent Child Abuse Conference Conference 3 hours 
+I Love You Ritual Practice (Little Miss Muffet) Workshop 30 minutes=0.5 hours 
+Impact Of Trauma Workshop 2 hours 
+Indiana Child Passenger Safety Conference 1 day=6 hours 
+Intro PD To Discipline Workshop 30 minutes=0.5 hours 
+Love Language for Kids Workshop 1.5 hours 
+ 
+Maternal Child Health Summit Summit 6 hours</pre>
+        </details>
+        
+        <details class="page-detail">
+          <summary>Page 34</summary>
+          <pre>33 
+ 
+Recognizing &amp; Responding to Eating Disorder Workshop 1.5 hours 
+Safekeeper Language Workshop 30 minutes=0.5 hours 
+Skills for Parenting in the Early Years Workshop 2 days=12 hours 
+Social Work Conference Conference 6 hours 
+The Impact of Morning Meeting And ‘Wish You Well’ Workshop 30 minutes=0.5 hours 
+The Joys of The Child and Teen Brain - Pulaski County Workshop 2 hours 
+What Are We Using Currently and What Impact Is It Having Workshop 30 minutes=0.5 hours 
+When Two Worlds Collide Workshop 1 hour 
+Youth Work in The Digital Age: Impact of Screen Time Workshop 2 hours 
+Dramatic Play in Early Childhood Training 1 hour 
+Emotional Intelligence for Personal and Professional Success Training 2 hours</pre>
+        </details>
+        
+        <details class="page-detail">
+          <summary>Page 35</summary>
+          <pre>34 
+ 
+Evidence Based Programs SuccessFactors 3 hours 
+Facilitating Healing, Resilience and Hope Trainer Mary Vicario Training 2 day Training=6 hours 
+Family Childcare: Part 1 CDA Training Training 30 clock hours 8/13-9/3 
+Family Childcare: Part 2 CDA Training Training 30 clock hours 9/4 - 9/25 
+Family Childcare: Part 3 CDA Training Training 30 clock hours 9/26 - 10/17 
+Family Childcare: Part 4 CDA Training Training 30 clock hours 10/22 - 11/13 
+Foster Family Resource Fair Resource Fair 2 hours 
+Fostering Biological Family Relationships</pre>
+        </details>
+        
+    </section>
+    
+    <section id="podcasts" class="category">
+      <h2>Podcasts</h2>
+      <p class="meta">PDF pages 36–36</p>
+      
+        <details class="page-detail">
+          <summary>Page 36</summary>
+          <pre>35 
+ 
+PODCASTS 
+Fostering Change <a href="https://podcasts.apple.com/us/podcast/fostering-change/id1473164197" target="_blank" rel="noopener">https://podcasts.apple.com/us/podcast/fostering-change/id1473164197</a> 
+On Purpose w/ Jay Shetty <a href="https://podcasts.apple.com/us/podcast/on-purpose-with-jay-" target="_blank" rel="noopener">https://podcasts.apple.com/us/podcast/on-purpose-with-jay-</a>
+shetty/id1450994021?i=1000518337293 
+The Adoption Connection <a href="https://theadoptionconnection.com/category/podcast/" target="_blank" rel="noopener">https://theadoptionconnection.com/category/podcast/</a> 
+The Forgotten Podcast <a href="https://podcasts.apple.com/us/podcast/the-forgotten-podcast/id1106738239" target="_blank" rel="noopener">https://podcasts.apple.com/us/podcast/the-forgotten-podcast/id1106738239</a> 
+The Adopting &amp; Fostering Home 
+<a href="https://podcasts.apple.com/us/podcast/the-adopting-and-fostering-" target="_blank" rel="noopener">https://podcasts.apple.com/us/podcast/the-adopting-and-fostering-</a>
+home/id1197628087 
+The Baffling Behavior Show {Parenting after Trauma} by Robyn Gobbel 
+<a href="https://podcasts.apple.com/us/podcast/the-baffling-behavior-show-parenting-after-" target="_blank" rel="noopener">https://podcasts.apple.com/us/podcast/the-baffling-behavior-show-parenting-after-</a>
+trauma/id1543535062</pre>
+        </details>
+        
+    </section>
+    
+    <section id="adoption" class="category">
+      <h2>Adoption</h2>
+      <p class="meta">PDF pages 37–40</p>
+      
+        <details class="page-detail">
+          <summary>Page 37</summary>
+          <pre>36 
+ 
+ADOPTION 
+TITLE 
+AUTHOR/DIRECTOR/ 
+PRODUCER/ACTOR 
+BOOK 
+/MOVIE 
+# OF PAGES 
+/LENGTH/ 
+MINUTES CREDIT HOURS 
+20 Things Adoptive Parents Need to Succeed. 
+Discover the Unique Need of Your Adopted Child (2009) Sherrie Eldridge Book 320 5.25 
+Abby&#x27;s Story (2020) 
+Thown Away Child Story Series Louise Allen Books 300 5 
+Adoption: Choosing, Living it, Loving it (2009) Dr. Ray Guarendi Book 192 3.25 
+Adopting Tiger (2017) Natalie Chavis-Fisher Book 170 2.75 
+A Long Way from Home (2018) Cathy Glass Book 336 5.5 
+A Mrs. Miracle Christmas (2021) Janet D. Munro (Director) Movie 84 1.5 
+Amish by Adoption (2015) Lily A. Bear Book 208 3.5 
+Are We There Yet?: Adopting and Raising 22 Kids! (2013) Sue Badeau Book 416 7 
+Before You Were Mine: Discovering Your Adopted Child&#x27;s Life story 
+(2011) 
+Susan TeBos &amp; Carissa 
+Woodwyk Book 180 3 
+Beneath the Mask: Understanding Adoptive Teens (2005) Debbie Riley and John Mekes Book 262 4.5 
+Born Broken: An Adoption Journey (2017) Kristen Berry Book 160 2.75 
+Can This Child Be Saved? Solutions for Adoptive and Foster Families 
+(1999) 
+Foster W Cline, MD and Cathy 
+Helding Book 308 5.25 
+Closure: A Trans-racial Adoptee&#x27;s Quest for her Birthmother - (2013) Bryan Tucker Movie 77 1.25 
+Color of Love (2020) Lifetime Network Movie 87 1.5</pre>
+        </details>
+        
+        <details class="page-detail">
+          <summary>Page 38</summary>
+          <pre>37 
+ 
+Confessions of an Adoptive Parent: Hope and Help from the Trenches of 
+Foster Care and Adoption (2018) Mike Berry Book 215 3.5 
+Daddy&#x27;s Little Princess (2014) Cathy Glass Book 304 5 
+Eye of the Storm: The Adoptive Parent’s Guide to Navigating the Teen 
+Years (2017) Katie Naftzger Book 160 2.75 
+Forever Mom: What to Expect When You&#x27;re Adopting (2014) Mary Ostyn Book 256 4.5 
+Foster the Family: Encouragement, Hope, and Practical Help for the 
+Christian Foster Parent (2022) Jamie C. Finn Book 240 4 
+Healing Trauma Through Loving Relationships: Hope for Foster and 
+Adoptive Families (2014) Nancy Fisher Book 124 2 
+Honestly Adoption: Answers to 101 Questions about Adoption and 
+Foster Care (2019) Mike &amp; Kristin Berry Book 206 3.5 
+I Am Somebody’s Child: The Regina Louise Story (2019) 
+Howard Braunstein 
+Films(Amazon Prime) Movie 87 1.5 
+Life All Around Me-Sequel to Ellen Foster (2005) Kaye Gibbons Book 218 3.75 
+NTI-National Adoption Competency Mental Health Training Initiative 
+www.adoptionsupport.org/nti/
+makes-a-difference/ 
+Training 
+site 
+Varies 
+depending on 
+training 
+completed 
+Varies depending on 
+training completed 
+Nurturing Adoptions: Creating Resilience After Neglect and Trauma 
+(2012) Deborah D. Gray Book 510 8 
+Orphan Justice (2013) Johnny Carr Book 197 3.25 
+Orphan Train (2017) PBS Documentary Movie 60 1 
+Parenting the Hurt Child: Helping Adoptive Families Heal and Grow 
+(2009) Gregory Keck Book 295 5</pre>
+        </details>
+        
+        <details class="page-detail">
+          <summary>Page 39</summary>
+          <pre>38 
+ 
+Positive Adoption: A Memoir (2015) Kathleen Guire Book 232 4 
+Questions Adoptees Are Asking: ...about beginnings...about birth 
+family...about (2009) Sherrie Eldridge Book 288 4.5 
+Reclaim Compassion: The Adoptive Parent&#x27;s Guide to Overcoming 
+Blocked Care with Neuroscience and Faith (2023) Lisa Qualls, Melissa Corkum Book 240 4 
+Replanted: Faith-based Support for Adoptive and Foster Families (2019) 
+Jennifer Ranter Hook, Joshua 
+Hook, Michael T. Berry Book 280 4.75 
+Telling the Truth to Your Adopted or Foster Child: Making Sense of the 
+Past (2015) 
+Jayne Schooler and Betsy 
+Keefer Book 256 4.25 
+The Forgotten Initiative Podcast 
+<a href="https://theforgotteninitiative.o" target="_blank" rel="noopener">https://theforgotteninitiative.o</a>
+rg/podcast/ Podcast 
+Varies 
+depending on 
+episode(s) 
+watched 
+Varies depending on 
+episode(s) watched 
+The Fosters TV Series 
+Season 1: 21 
+Episodes 
+Season 2: 21 
+Episodes 
+Season 3: 20 
+Episodes 
+Season 4: 20 
+Episodes 
+Season 5: 22 
+Episodes 
+ 
+Each episode= 60 
+minutes 
+Up to 8 alternative 
+training hours (See Policy 
+12.14) 
+ 
+The Open-Hearted Way to Open Adoption: Helping Your Child Grow Up 
+Whole - 2016 Lori Holden Book 228 4 
+The Primal Wound (2003) Nancy Newton Verrier Book 256 4.25</pre>
+        </details>
+        
+        <details class="page-detail">
+          <summary>Page 40</summary>
+          <pre>39 
+ 
+The Secret Daughter: A Beautiful Novel of Adoption, Heartbreak, and a 
+Mother’s Love - (2015) Kelly Rimmer Book 306 5.25 
+This Is Us TV Series 
+Season 1: 18 
+Episodes 
+Season 2: 18 
+Episodes 
+Season 3: 18 
+Episodes 
+Season 4: 18 
+Episodes 
+Season 5: 16 
+Episodes 
+Season 6: 18 
+Episodes 
+Each episode= 60 
+minutes 
+Up to 8 alternative 
+training hours (See Policy 
+12.14) 
+ 
+Will You Love Me? The Story of My Adopted Daughter Lucy (2014) Cathy Glass Book 304 5.25 
+Three Identical Strangers-Documentary (2018) Tim Wardle Movie 96 1.5 
+Tied with Heartstrings (2013) 
+Marian D. Reinford &amp; Emily D. 
+Martin Book 308 5.25 
+To Love A Child - (2018) 
+Marianne Takas &amp; Edward 
+Warner Book 203 3.25 
+Twenty Life Transforming Choices Adoptees Need to Make (2015) Sherrie Eldridge Book 240 4 
+What White Parents Should Know about Transracial Adoption: An 
+Adoptee&#x27;s Perspective on Its History, Nuances, and Practices (2021) 
+ Melissa Guida-Richards 
+(Author), Paula Guida 
+(Foreword) Book 256 4.25 
+You Should Be Grateful: Stories of Race, Identity, and Transracial 
+Adoption(2023) Angela Tucker Book 208 3.50 
+FOSTER CARE</pre>
+        </details>
+        
+    </section>
+    
+    <section id="foster-care" class="category">
+      <h2>Foster Care</h2>
+      <p class="meta">PDF pages 41–46</p>
+      
+        <details class="page-detail">
+          <summary>Page 41</summary>
+          <pre>40 
+ 
+TITLE 
+AUTHOR/DIRECTOR 
+/PRODUCER/ACTOR 
+BOOK/ 
+MOVIE 
+# OF PAGES/ 
+LENGTH/ 
+MINUTES CREDIT HOURS 
+A Baby&#x27;s Cry (2012) Cathy Glass Book 320 5.25 
+A Chance in the World (2012) Steve Pemberton Book 272 4.5 
+A Forever Family: Fostering Change One Child at A Time (2018) Rob Scheer Book 320 5.25 
+A Holiday Homecoming (2021) Candice T. Cain 
+Movie 
+(Prime 
+Video) 85 1.5 
+A Life Lost: Jackson is Haunted by a Secret from his Past (2021) Cathy Glass Book 336 5.5 
+Another Forgotten Child (2013) Cathy Glass Book 304 5 
+Another Place at the Table (2004) Kathy Harrison Book 256 4.25 
+A Terrible Secret (2020) Cathy Glass Book 336 5.25 
+Attachment and Bonding in the Foster and Adopted Child (2014) 
+James Kenny PHD, Peter 
+Kenney JD. Book 211 3.5 
+Beyond Acceptance (2011) 
+Larry Bowron; Leslie Naugle 
+(director) Movie 125 2 
+Breaking Through Foster Care: A Survival Guide Based on the Reflection 
+of a Foster Mom (2020) Robin LaVonne Hunt Book 199 3.25 
+Can I Let You Go? (2016) Cathy Glass Book 336 5.5 
+Closer to Home (2015) Joan Montreuil Movie 108 1.75 
+Cruel to be Kind (2017) Cathy Glass Book 336 5.5 
+Doorstep Children: Understanding Foster Care (2015) Pam Baggott Book 202 3.25 
+Eden&#x27;s Story (2021) Thrown Away Child Story Series Louise Allen Books 300 5 
+Faith &amp; Foster Care: How We Impact God&#x27;s Kingdom (2016) Dr. John DeGarmo Book 176 2 
+Faith to Foster: An All-American Story of Loving the Least of These 
+(2017) TJ &amp; Jenn Menn Book 200 3.5</pre>
+        </details>
+        
+        <details class="page-detail">
+          <summary>Page 42</summary>
+          <pre>41 
+ 
+Finding a Family (2011) Mark Jean Movie 87 1.5 
+Finding Stevie (2019) Cathy Glass Book 336 5.5 
+First Circle (2010) Heather Rae 
+Document
+ary 72 1.25 
+Foster (2018) Deborah Oppenheimer 
+Document
+ary 153 2.5 
+Foster Club Online Training site 
+<a href="https://protect2.fireeye.com/v1/url?k=c700f73f-989bce08-c704be3f-" target="_blank" rel="noopener">https://protect2.fireeye.com/v1/url?k=c700f73f-989bce08-c704be3f-</a>
+86ab8bdaf1e2-a881943bfa60e60d&amp;q=1&amp;e=8c8c58be-fd2c-417d-acab-
+99453ebdfe18&amp;u=https%3A%2F%2Fwww.fosterclub.com%2Ffoster-
+parent-training%2Fcourse-catalog 
+Foster Parenting Trainings 
+NOTE: There is a subscription 
+fee to access these trainings 
+Training 
+site 
+Varies 
+depending on 
+training 
+completed 
+Varies depending on 
+training completed 
+Foster the Family: Encouragement, Hope, and Practical Help for the 
+Christian Foster Parent (2022) Jamie C. Finn Book 240 4 
+Fostered: One Woman&#x27;s Powerful Story of Finding Faith and Family 
+through Foster Care (2022) Tori Hope Peterson Book 176 3 
+Foster Parent Portal 
+<a href="https://www.indianafostercare.org/s/article/Licensed-Foster-Parent-" target="_blank" rel="noopener">https://www.indianafostercare.org/s/article/Licensed-Foster-Parent-</a>
+Resources 
+Indiana Foster Care (Licensed 
+Foster Parent Resources Website 
+Varies 
+depending on 
+training 
+completed 
+Varies depending on 
+training completed 
+God&#x27;s Compass (2016) Stephan Schultze Movie 99 1.75 
+Goodbye Sarah Jane (2017) Sequoya Griffin Book 414 7 
+Growing Up in the Care of Strangers: The 
+Experiences, Insights, and Recommendations of Eleven Former Foster 
+Kids (2009) Waln. K. Brown &amp; John R. Seita Book 192 3.25 
+Heartland TV Series 18 Seasons 
+ Each episode= 45 
+minutes = .75 minutes</pre>
+        </details>
+        
+        <details class="page-detail">
+          <summary>Page 43</summary>
+          <pre>42 
+ 
+Up to 8 alternative 
+training hours (See Policy 
+12.14) 
+ 
+I Miss Mummy: The True Story of a Frightened Young Girl Who is 
+Desperate to go Home (2014) Cathy Glass Book 368 6.25 
+Innocent: The True Story of Siblings Struggling to Survive (2019) Cathy Glass Book 336 5.5 
+Instant Family (2018) Mark Wahlberg Movie 118 2 
+In the Best Interest of the Child: A practice guide to assist the parent 
+through the Child in Need of Services process-Version 4 (2018) 
+Published by IARCA 
+ 
+<a href="http://www.iarca.org/uploads/" target="_blank" rel="noopener">http://www.iarca.org/uploads/</a>
+2018_Professional_Guide_Chil
+d_Best_Interest.pdf Book 46 0.75 
+In the Best Interest of the Children (1992) Michael Ray Rhodes (Director) Movie 96 1.5 
+Jacob&#x27;s Story (2021) Thrown Away Child Story Series Louise Allen Book 261 4.25 
+Jesus, Coffee, and Foster Kids: The Reality of Foster Care (2022) Lisa Baptist Book 81 1.25 
+Keep the Doors Open: Lessons Learned from a Year of Foster 
+Parenting(2020) Kristen Berry Book 220 3.75 
+Kids, Kids, Kids: My Life Raising 100 Foster Children Over 30 Years (2016) Marlene L. Burns Book 182 3 
+Life in the Foster Lane: Practical Insights on Fostering Teens (2018) Lesia Knudsen Book 138 2.25 
+Like Family: Growing up in Other People’s Houses: A Memoir (2013) Paula McLain Book 288 4.5 
+Making a Difference: Foster Care and Adoption (2019) 
+Peter Kenny, JD 
+James Kenny, PhD Book 113 2 
+Mummy Told Me Not to Tell (2010) Cathy Glass Book 352 6 
+Neglected (2022) Cathy Glass Book 336 5.5</pre>
+        </details>
+        
+        <details class="page-detail">
+          <summary>Page 44</summary>
+          <pre>43 
+ 
+Nobody&#x27;s Son (2017) Cathy Glass Book 334 5.5 
+No Ordinary Liz: An extraordinary story of life and family (2018) Liz Sutherland Book 126 2 
+One for the Murphy (2013) Lynda Mullaly Hunt Book 256 4.25 
+Pictures of Hollis Woods (2007) Tony Bill (Director) Movie 97 1.75 
+Reagandoodle and Little Buddy: The True Story of a Labradoodle and his 
+Toddler Best Friend (2018) 
+Sandi Swiridoff, Wendy 
+Dunham Book 192 3.25 
+Reframing Foster Care (2018) Jason Johnson Book 264 4.5 
+ReMoved (2013) Nathaniel Matanick Movie 10 0.25 
+SAFE: A Memoir of Fatherhood, Foster Care and the Risk We Take for 
+Family(2024) Mark Daley Book 304 5 
+Saving Danny (2015) Cathy Glass Book 336 5.5 
+Stranger Care: A Memoir of Loving What Isn&#x27;t Ours (2021) Sarah Sentilles Book 432 7.25 
+The Broken Rose Matt McClelland (Director) Movie 111 2.5 
+The Church and Foster Care: God&#x27;s Call to a Growing Epidemic (2016) Dr. John DeGarmo Book 176 2 
+The Florida Project (2017) Sean Baker (Director) Movie 111 1.75 
+The Foster Parenting Manual: A Practical Guide to Creating a Loving, 
+Safe and Stable Home (2013) John DeGarmo Book 160 2.75 
+The Garbage Bag Kids (2015) Virgina Jeffers Book 116 2 
+The Kid with a Bike (2011) 
+Jean-Pierre Dardenne, Luc 
+Dardenne Movie 127 2.25 
+The Language of Flowers - 2011 Vanessa Diffenbaugh Book 334 5.75 
+The Lost and Found Family (2019) Lucas Till Movie 90 1.5 
+The Ride (2020) Alex Ranarivelo (Director) Movie 98 1.75 
+To the End of June: The Intimate Life of American Foster Care - 2013 Cris Beam Book 336 5.75 
+Until Every Child is Home: Why the Church Can and Must Care for 
+Orphans (2019) Russell D. Moore Book 230 3.45 
+Welcome to the Rollercoaster -(2014) D.D. Foster Book 238 4</pre>
+        </details>
+        
+        <details class="page-detail">
+          <summary>Page 45</summary>
+          <pre>44 
+ 
+What Foster Parents Need to Know: Keeping a Journal, Handling 
+Allegations, Adoption Subsidies, and More (2015) James Kenny, PhD Book 64 1 
+White Oleander (2002) Michelle Pfieffer Movie 110 1.75 
+Critical Partners for Permanency Training 1 
+Foster Family Resource Fair 
+Resource 
+Fair 2 
+Fostering Former Foster Youth Voices Webinar 1.5 
+Habits Of the Household Series Training 
+9 weeks 1 hour each 
+session 
+Impact of Separation on Children and Youth 
+Support 
+Group 2 hours 
+ 
+KINSHIP/RELATIVE CARE 
+Gifted (2017) Marc Webb Movie 101 1.75 
+I Love Your from the Edges: Lessons from Raising Grandchildren (2014) Karen Best Wright Book 124 2 
+Raising Our Children’s Children (2014) Deborah Doucette- Dudman Book 256 4.25 
+Raising Your Children&#x27;s Children: Help for Grandparents Raising 
+Grandkids (2014) Martha Evans` Sparks Book 160 2.75 
+Relatives Raising Children: An Overview of Kinship Care (1997) 
+Joseph Crumbley &amp; 
+Robert L. Little Book 119 2 
+Safety (2020) Reginald Hudlin Movie 122 2 
+Fostering Biological Family Relationships Training 1.5 hours</pre>
+        </details>
+        
+        <details class="page-detail">
+          <summary>Page 46</summary>
+          <pre>45</pre>
+        </details>
+        
+    </section>
+    
+    <section id="kinship-relative-care" class="category">
+      <h2>Kinship / Relative Care</h2>
+      <p class="meta">PDF pages 46–46</p>
+      
+        <details class="page-detail">
+          <summary>Page 46</summary>
+          <pre>45</pre>
+        </details>
+        
+    </section>
+    
+    <section id="sexual-abuse" class="category">
+      <h2>Sexual Abuse</h2>
+      <p class="meta">PDF pages 47–48</p>
+      
+        <details class="page-detail">
+          <summary>Page 47</summary>
+          <pre>46 
+ 
+SEXUAL ABUSE 
+TITLE 
+AUTHOR/DIRECTOR/ 
+PRODUCER/ACTOR 
+BOOK/ 
+MOVIE 
+# OF 
+PAGES/ 
+LENGTH/ 
+MINUTES 
+CREDIT 
+HOURS 
+Abused Boys: The Neglected Victims of Sexual Abuse Mic Hunter Book 352 5.75 
+Beginning to Heal: A First Book for Men and Women Who 
+Were Sexually Abused as Children (2003) Ellen Bass &amp; Laura Davis Book 125 2 
+Black Girl Missing (2023)-scripted feature 
+<a href="https://www.imdb.com/title/tt26453917/" target="_blank" rel="noopener">https://www.imdb.com/title/tt26453917/</a> (Also available on 
+Amazon &amp;Lifetime channel Delmar Washington (Director) Movie 88 1.50 
+Boys Documentary 
+<a href="https://vimeo.com/ondemand/boysdoc" target="_blank" rel="noopener">https://vimeo.com/ondemand/boysdoc</a> Boys Documentary Movie/documentary 52 .75 
+California&#x27;s Forgotten Children (2023)-documentary 
+<a href="https://www.californiasforgottenchildren.com/" target="_blank" rel="noopener">https://www.californiasforgottenchildren.com/</a> (Available on 
+Amazon, Vimeo, Apple TV) Melody C. Miller (Director) Movie/documentary 94 1.50 
+Combating Trafficking Through Education 
+OnWatch 
+<a href="https://www.rightnowmedia.org/Content/Series/4" target="_blank" rel="noopener">https://www.rightnowmedia.org/Content/Series/4</a>
+72031 Online training 56 1 
+Free Cyntoia: My search for Redemption in the American 
+Prison System (2019) 
+ Cyntoia Brown Book 320 5.25 
+Girls Like Us: Fighting for a World where girls are not for 
+sale: A Memoir (2012)
+ 
+Rachel Lloyd 
+ Book 288 4.75</pre>
+        </details>
+        
+        <details class="page-detail">
+          <summary>Page 48</summary>
+          <pre>47 
+ 
+ 
+ 
+In Pursuit of Love: One Woman’s Journey from Trafficked 
+to Triumphant (2020) 
+Rebecca Bender 
+ Book 288 4.75 
+Keep Sweet: Pray and Obey (2022)-documentary series 
+ 
+<a href="https://imdb.com/title/tt20560404/" target="_blank" rel="noopener">https://imdb.com/title/tt20560404/</a> TV miniseries 195 3.25 
+I am Jane Doe Documentary 
+<a href="https://www.iamjanedoefilm.com/" target="_blank" rel="noopener">https://www.iamjanedoefilm.com/</a> Mary Mazzio Movie 99 1.75 
+Made in the U.S.A.: The Sex Trafficking of America&#x27;s Children 
+(2014) Alisa Jordheim Book 251 4.25 
+Meeting Them Where They’re At: Working with Survivors of 
+Domestic and Minor Sex Trafficking with ITVAP 
+<a href="https://indianacesa.org/icesa-programs-" target="_blank" rel="noopener">https://indianacesa.org/icesa-programs-</a>
+training/archived-webinars/ Webinar 75 1.25 
+My Body Belongs to Me (2014) Jill Starishevsky Book 32 0.5 
+No Place to Hide: The Rehtaeh Parsons Story (2015) Rama Rau Movie 48 0.75 
+Tell Me Who I Am (2019) Simon Chinn (Producer) Documentary 86 1.50 
+The Slave across the street: The True Story of how an 
+American Teen Survived in the world of Human Trafficking 
+(2010) Theresa Flores Book 160 2.75 
+ Trafficked in America 
+<a href="https://www.pbs.org/wgbh/frontline/documentary/traffic" target="_blank" rel="noopener">https://www.pbs.org/wgbh/frontline/documentary/traffic</a>
+ked-in-america/ 
+Understanding Your Child&#x27;s Sexual Behaviors: What&#x27;s 
+Normal and Healthy (2015) Toni Cavanagh Johnson, Ph.D. Book 189 3.25 
+&quot;Why, Gary, Why?&quot; (2019) Jody Plauche Book 222 3.75</pre>
+        </details>
+        
+    </section>
+    
+    <section id="substance-use" class="category">
+      <h2>Substance Use</h2>
+      <p class="meta">PDF pages 49–49</p>
+      
+        <details class="page-detail">
+          <summary>Page 49</summary>
+          <pre>48 
+ 
+SUBSTANCE USE 
+TITLE 
+AUTHOR/DIRECTOR/ 
+PRODUCER/ACTOR 
+BOOK/ 
+MOVIE 
+# OF 
+PAGES/ 
+LENGTH 
+/MINUTES 
+CREDIT 
+HOURS 
+A Beautiful Boy (2018) Dede Gardner, Jeremy Kleiner Movie 121 2 
+A Beautiful Boy: A Father&#x27;s Journey Through His Son&#x27;s Addiction 
+(2009) David Sheff Book 352 6 
+Ben Is Back (2018) Julia Roberts Movie 103 1.75 
+Four Good Days (2021) Glenn Close Movie 100 1.75 
+Jacinta (2020) Jessica Earnshaw 
+Documentar
+y 105 1.75 
+The Least of Us: True Tales of America and in the Time of Fentanyl 
+and Meth (2021) Sam Quinones Book 432 7.25 
+The Mystery of Risk: Drugs, Alcohol, Pregnancy and the Vulnerable 
+Child (2011) Ira Chasnoff Book 279 4.75 
+Where has Mummy Gone? (2018) Cathy Glass Book 336 5.25</pre>
+        </details>
+        
+    </section>
+    
+    <section id="effects-of-trauma" class="category">
+      <h2>Effects of Trauma</h2>
+      <p class="meta">PDF pages 50–57</p>
+      
+        <details class="page-detail">
+          <summary>Page 50</summary>
+          <pre>49 
+ 
+EFFECTS OF TRAUMA 
+TITLE 
+AUTHOR/DIRECTOR/ 
+PRODUCER/ACTOR 
+BOOK/ 
+MOVIE 
+# OF 
+PAGES/ 
+LENGTH 
+/MINUTES 
+CREDIT 
+HOURS 
+13 Reasons Why (Season 1) - 2017 first episode, 2020-episode 3 
+NOTE: See alternative hour guidelines Joseph Incaprera Movie 
+724 (all 
+episodes) 
+12 (8 
+credits 
+limit) 
+A Chance in the World: An Orphan Boy, A Mysterious Past, and 
+How He Found a Place Called Home (2012) Steve Pemberton Book 268 4.5 
+A Child Called It: One Child’s Courage to Survive(1995) Dave Pelzer Book 180 3 
+Age Out (2018) A.J. Edwards Movie 91 1.5 
+A Man Named Dave: A Story of Triumph and Forgiveness (2000) Dave Pelzer Book 284 4.75 
+A Piece of Cake (2007) Cupcake Brown Book 500 8 
+A Thousand and One Movie 116 2 
+All at Once (2016) Jon Abrahams Movie 152 2 
+Another Forgotten Child (2013) Cathy Glass Book 304 5 
+Another Place at the Table (2004) Kathy Harrison Book 242 4 
+Castaway Kid (2007) R.B. Mitchell Book 272 4.5 
+Before &amp; After: The Incredible Real-Life Stories of Orphans Who 
+Survived the Tennessee Children&#x27;s Home Society (2019) Judie Christie &amp; Lisa Wingate Book 320 5.25 
+Before We Were Yours: A Novel (2019 Lisa Wingate Book 384 6.5 
+Billy&#x27;s Story (2022) Thrown Away Child Story 
+Series Louise Allen Books 304 5 
+Breaking Night: A Memoir of Forgiveness, Survival, and My Journey 
+from Homeless to Harvard (2011) Liz Murray Book 304 5 
+Broken Places - (2019) Roger Weisberg Movie 76 1.25</pre>
+        </details>
+        
+        <details class="page-detail">
+          <summary>Page 51</summary>
+          <pre>50 
+ 
+Building the Bonds of Attachment: Awakening Love in Deeply 
+Traumatized Children (2017) Daniel A. Hughes Book 304 5 
+Building the Bonds of Attachment: Awakening Love in Deeply 
+Troubled Children (1998) Daniel A. Hughes Book 272 4.5 
+Call Me Cockroach (2015) Leigh Byrne Book 332 5.5 
+Call Me Tuesday (2012) Leigh Byrne Book 329 5.5 
+Childhood Disrupted: How Your Biography Becomes Your Biology 
+and How You Can Heal (2016) Donna Jackson Nakazawa Book 304 5 
+Cinder Girl: My Journey Out of the Ashes to a Life of Hope (2019) Christina Meredith Book 207 3.5 
+Cracked Up - The Darrell Hammond Story - (2018) Michelle Esrick (Director) Movie 97 1.75 
+Cry Silent Tears (2013) Joe Peters Book 307 5 
+Damaged Angels: An Adoptive Mother Discovers the Tragic Toll of 
+Alcohol in Pregnancy (2009) Bonnie Buxton Book 331 5.5 
+Damaged: The Heartbreaking True Story of a Forgotten Child 
+(2007) Cathy Glass Book 352 6 
+Dandelion on My Pillow, Butcher Knife Beneath Beth Thomas Book 302 5 
+Demon Copperhead (2022) Barbara Kingsolver Book 560 9.25 
+Discarded Things (2020) Joanne Hock; Tara Lynn Marcelle Movie 107 1.75 
+Eden’s Story: Thrown Away Child Story Series (2021) Louise Allen Books 300 5 
+Educated (2018) Tara Westover Book 329 5.5 
+Emotional Inheritance (2022) Galit Atlas Book 288 4.75 
+Etched in the Sand (2013) Regina Calcaterra Book 320 5.25 
+Everyday Trauma: Remapping the Brain&#x27;s Response to Stress, 
+Anxiety, and Painful Memories for a Better Life (2021) Tracey Shors, PhD Book 208 3.5</pre>
+        </details>
+        
+        <details class="page-detail">
+          <summary>Page 52</summary>
+          <pre>51 
+ 
+Finding Fish (2001) Antwone Q. Fisher &amp; Mim E. Rivas Book 262 4.25 
+Finding the Way Home (2019) 
+Documentar
+y 97 1.5 
+Foster Boy (2019) Shaquille O&#x27;Neal Movie 99 1.75 
+From Fear to Love: Parenting Difficult Adopted Children (2010) B. Bryan Post Book 116 2 
+From Place to Place (2011) <a href="https://instituteforfamily.org/from-place-to-place/" target="_blank" rel="noopener">https://instituteforfamily.org/from-place-to-place/</a> 
+Documentar
+y 80 1.25 
+Fun Games and Physical Activities to Help Heal Children Who Hurt Beth Powell Book 176 3 
+Garbage Suitcase (2016) Shenandoah Chefalo Book 198 3.25 
+Ghost Girl: The True Story of a Child in Desperate Peril - and a 
+Teacher Who Saved Her (2017) Torey Hayden Book 416 7 
+Gimme Shelter (2013) Ron Krauss Movie 101 1.75 
+Girl Alone (2019) Cathy Glass Book 336 5.5 
+Girl Unbroken (2016) Regina Calcaterra &amp; Rosie Maloney Book 401 6.5 
+If You Tell: A True Story of Murder, Family Secrets, and the 
+Unbreakable Bond of Sisterhood (2019) Gregg Olsen Book 431 7.25 
+Invisible Child: Poverty, Survival, and Hope in an American City 
+(2021 Andrea Elliott Book 624 6.5 
+Joe Bell (2020) Reinaldo Marcus Green (Director) Movie 93 1.5 
+Love Like You&#x27;ve Never Been Hurt: Hope, Healing, and the Power 
+of an Open Heart (2018) Jentezen Franklin Book 240 4 
+Maid (2021) 
+ Netflix 
+Series 
+539 
+Episode 1 
+(.75 ) 
+Episode 2 (1 
+hour) 
+9.25 
+*NOTE: 
+Can only 
+count up 
+to 8</pre>
+        </details>
+        
+        <details class="page-detail">
+          <summary>Page 53</summary>
+          <pre>52 
+ 
+Episode 3 
+(.75 ) 
+Episode 4 
+(.75 ) 
+Episode 5 (1 
+hour) 
+Episode 6 (1 
+hour) 
+Episode 7 (1 
+hour) 
+Episode 8 (1 
+hour) 
+Episode 9 (1 
+hour) 
+Episode 10 (1 
+hour) 
+alternativ
+e training 
+hours 
+annually) 
+Maid: Hard Work, Low Pay, &amp; A Mother&#x27;s Will to Survive (2019) 
+Stephanie Land Book 288 4.75 
+Michiana Family Center Trainings <a href="https://michianafamilycenter.org/events" target="_blank" rel="noopener">https://michianafamilycenter.org/events</a> Training site 
+Varies 
+depending 
+on training 
+Varies 
+depending 
+on 
+training 
+Murder, Motherhood, and Miraculous Grace: A True Story 
+Hardcover (2019) Debra Moerke Book 352 6 
+Off and Running (2010) Nicole Opper Movie 85 1.5</pre>
+        </details>
+        
+        <details class="page-detail">
+          <summary>Page 54</summary>
+          <pre>53 
+ 
+Nurturing Resilience: Helping Clients Move Forward with 
+Developmental Trauma -An Integrative Somatich Approach (2018) Kathy Kain, Stephen Terrell, Petter Levine Book 264 4.50 
+Not Cinderella’s Type Jenni James Movie 97 1.75 
+On The Edge of the Unthinkable (2011) Paula Ann Kyle Book 189 3.25 
+One Child (2016) Torey L. Hayden Book 336 5.5 
+One Last Christmas (2019) Henderson Maddox Film (Amazon Prime) Movie 159 2.75 
+Orphan Train (2017) Christina Baker Kline Book 278 4.75 
+Please Stop Laughing at Us (2010)-Bullying Jodee Blanco Book 443 7 
+Princess of the Row (2019) Van Maximilian Carison Movie 85 1.5 
+Securely Attached: How Understanding Childhood Trauma Will 
+Transform Your Parenting (2020) Mike &amp; Kristin Berry Book 288 4.75 
+She is Mine: A War Orphan’s Incredible Journey of Survival Stephanie Fast Book 224 3.75 
+Short Term 12 (2013) Destin Daniel Cretton Movie 96 1.5 
+Small Wonders: Healing Childhood Trauma with EMDR (2007) Joan Lovett, M.D. Book 356 6 
+Spilled Milk: Based on a true story (2013) K. L. Randis Book 320 5.5 
+Street Child: A Memoir (2014) Justin Reed Early Book 236 4 
+Surviving Foster Care: A Journey of Self-Discovery (2021) 
+Janetta M. Coleman, MS, LSW, CMP 
+Book (from 
+RAPT 
+Conference) 115 2 
+Survivor: A Memoir (2017) Christina Crawford Book 268 4.5 
+Take Care of Maya (2023) Henry Roosevelt (Director) 
+Movie 
+(Netflix) 103 1.75 
+Tell Me How It Ends: An Essay in 40 Questions (2017) Valeria Luiselli &amp; Jon Lee Anderson Book 128 2.25 
+The Act (2019) 
+Nick Antosca 
+Michelle Dean 
+Britton Rizzio 
+Gregory Shephard TV Series 
+Episode 1:50 
+min = .75 min 
+Episode 2: 52 
+min- .75 min 
+Total= 6.5 
+alternativ
+e training 
+hours (see</pre>
+        </details>
+        
+        <details class="page-detail">
+          <summary>Page 55</summary>
+          <pre>54 
+ 
+Episode 3: 50 
+min = .75 min 
+Episode 4: 47 
+min= .75 min 
+Episode 5: 55 
+min= 1 hr. 
+Episode 6: 45 
+min= .75 min 
+Episode 7: 45 
+min- .75 min 
+Episode 8: 56 
+min= 1 hr. 
+Total= 6.5 
+alternative 
+training 
+hours 
+individual 
+episodes 
+for single 
+if entire 
+miniseries 
+not 
+complete
+d) 
+The Body Keeps Score: Brain, Mind and Body in the Healing of 
+Trauma (2015) Dr. Bessel Van Der Kolk Book 464 7.75 
+The Boy in the Window (2019) Bobby D Eaton Book 213 3.5 
+The Boy Who Was Raised as a Dog: And Other Stories from a Child 
+Psychiatrist’s Notebook--What Traumatized Children Can Teach 
+Us About Loss, Love, and Healing Bruce D. Perry Book 288 4.75 
+The Deepest Well: Healing the Long-Term Effects of Childhood 
+Adversity (2019) Dr. Nadine Burke Harris Book 273 4.5 
+The Drop Box (2015) Brian Ivie Movie 79 1.25 
+The Glass Castle (2017) Gil Netter, Ken Kao, Erik Feig Movie 127 2.25 
+The Glass Castle (2006) Jeannette Walls Book 288 4.75 
+The Great Alone (2019) 
+NOTE: See alternative hour guidelines Kristin Hannah Book 545 
+9 (8 credit 
+limit)</pre>
+        </details>
+        
+        <details class="page-detail">
+          <summary>Page 56</summary>
+          <pre>55 
+ 
+The Great Gilly Hopkins (2016) Stephen Herek Movie 139 2.25 
+The Long Tail of Trauma Elizabeth Wilcox Book 266 4.5 
+The Lost Boy: A Foster Child’s Search for the Love of a Family 
+(1997) Dave Pelzer Book 340 5.75 
+The Program: Cons, Cults &amp; Kidnapping it’s about the Ivy Ridge 
+Academy Docuseries 
+Episode 1: 62 
+min (1hr) 
+Episode 2: 62 
+min (1hr) 
+Episode 3: 66 
+min (1hr) 
+190 min 
+ 3.25 
+The Ron Clark Story (2006) Randa Haines Movie 90 1.5 
+The Saddest Girl in the World (2009) Cathy Glass Book 336 5.5 
+The Silent Cry (2016) Cathy Glass Book 320 5.25 
+The Simple Guide to Child Trauma (2016) Betsy De Thierry Book 69 1.25 
+The Trials of Gabriel Fernandez - A boy who endured horrific abuse 
+by his mother and her boyfriend, and complex systems that failed 
+to protect him Brian Knappenberger 
+Documentar
+y Series 
+6 episodes - 
+1 hr each 6 
+The Turpin 13: Family Secrets Exposed Amazon Prime 
+Documentar
+y 87 1.5 
+The Unforgiveable (2021) Nora Fingscheidt (Director) Movie 112 2 
+The Unloved (2009) Samantha Morton Movie 108 1.75 
+They Cage the Animals at Night: The True Story of an Abandoned 
+Child&#x27;s Struggle for Emotional Survival (2017) Jennings Michael Burch Book 336 5.5 
+Three Little Words: A Memoir (2009) Ashley Rhodes-Courter Book 336 5.5</pre>
+        </details>
+        
+        <details class="page-detail">
+          <summary>Page 57</summary>
+          <pre>56 
+ 
+Thrown Away Child (2017) Louise Allen Book 285 4.75 
+Thrown Away Child Story Series: Stella&#x27;s Story (2020) Louise Allen Books 300 5 
+Tiny Prisoners: Two siblings trapped in a world of abuse. One 
+woman determined to free them (2016) Maggie Hartley Book 272 4.5 
+Too Close to Me: The Middle-Aged Consequences of Revealing a 
+Child Called &#x27;&#x27;It&#x27;&#x27; - (2014) Dave Pelzer Book 256 4.25 
+Too Scared to Tell (2020) Cathy Glass Book 336 5.25 
+Trauma and Recovery (2022) Judith Herman Book 480 8 
+Tulsa (2020) Scott Pryer, Gloria Stella (Directors) Movie 120 2 
+Unbelievable-8-part series (2019) Susannah Grant Movie 385 6.5 
+Unspeakable: Surviving My Childhood and Finding My Voice (2022) Jessica Willis Fisher Book 352 6 
+Walk to Beautiful: The Power of Love and a Homeless Kid Who 
+Found the Way - (2014) Mr. Jimmy Wayne &amp; Ken Abraham Book 400 6.75 
+What Happened to You?: Conversations on Trauma, Resilience &amp; 
+Healing (2021) Oprah Winfrey &amp; Dr. Bruce D. Perry Book 304 5 
+What My Bones Know: A Memoir of Healing from Complex Trauma 
+(2022) Stephanie Foo Book 352 6 
+Why Me? - (2010) Sarah Burleton Book 107 1.75 
+In the Shadow of the Valley: A Memoir (2020) Bobi Conn Book 321 5.5 
+Wounds of the Father: A True Story of Child Abuse, Betrayal, and 
+Redemption -(2015) Elizabeth Garrison Book 364 6 
+You Are My Home (2020) Amanda Raymond Movie 92 1.5</pre>
+        </details>
+        
+    </section>
+    
+  </main>
+</div>
+
+<script>
+const searchBox = document.getElementById('searchBox');
+const sections = Array.from(document.querySelectorAll('.category'));
+searchBox.addEventListener('input', () => {
+  const q = searchBox.value.toLowerCase().trim();
+  sections.forEach(section => {
+    const match = section.textContent.toLowerCase().includes(q);
+    section.classList.toggle('hidden', q && !match);
+  });
+});
+</script>
+</body>
+</html>
